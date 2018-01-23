@@ -41,3 +41,9 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 * Installed SBT version is 1.1.0
 * Installed Apache Maven version is 3.5.2
 * Installed Python version is 3.5.4
+ 
+
+
+### E. Spark Installation
+![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(7).png)
+* UI of Spark in cmd.  Spark installation needs the JAVA_HOME, HADOOP_HOME, SPARK_HOME, and its path be set in the system's environments.  The winutils.exe should be set in the bin folder of the Hadoop program (or make a dummy hadoop folder).

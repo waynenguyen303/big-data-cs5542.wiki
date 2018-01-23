@@ -27,4 +27,8 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 ### C. IDE Installation
 - **IntelliJ**
 ![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(11).png)
-       - IntelliJ IDE should also have SBT, Maven, and SCALA plugins installed 
+       - UI of IntelliJ.  IntelliJ IDE should also have SBT, Maven, and SCALA plugins installed. (spark optional)
+ 
+- **PyCharm**
+![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(10).png) 
+       - UI of Pycharm.  Pycharm IDE should have tensorflow and spark plugins installed.

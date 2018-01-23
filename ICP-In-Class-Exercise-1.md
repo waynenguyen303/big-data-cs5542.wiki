@@ -47,3 +47,14 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 ### E. Spark Installation
 ![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(7).png)
 * UI of Spark in cmd.  Spark installation needs the JAVA_HOME, HADOOP_HOME, SPARK_HOME, and its path be set in the system's environments.  The winutils.exe should be set in the bin folder of the Hadoop program (or make a dummy hadoop folder).
+ 
+
+### F. Tensorflow Installation (Check with script)
+![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(8).png)
+* Tensorflow can be installed by using cmd or through an IDE.  
+* The script: 
+       - >>>importtensorflowastf
+       - >>>hello=tf.constant('Hello, TensorFlow!')
+       - >>>sess=tf.Session()
+       - >>>print(sess.run(hello))
+* was ran in the python 3.5.4 interactive shell in cmd to check that tensorflow is correctly installed.

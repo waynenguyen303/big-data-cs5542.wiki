@@ -2,4 +2,5 @@
 by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 
 
-## Installation and Configuration for CS5542
+
+## 1. Installation and Configuration of Software for CS5542

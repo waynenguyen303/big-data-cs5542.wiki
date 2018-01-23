@@ -32,3 +32,7 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 - **PyCharm**
 ![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(10).png) 
        - UI of Pycharm.  Pycharm IDE should have tensorflow and spark plugins installed.
+ 
+- **Android Studio**
+![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(4).png)
+       -UI of Android Studio.  Android Studio IDE needs a current JDK and SDK (can be auto installed). An AVD emulator is recommended to run android applications on the desktop.

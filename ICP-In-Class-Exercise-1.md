@@ -63,3 +63,4 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
        - >>> print(sess.run(hello))
  
 * was ran in the python 3.5.4 interactive shell in cmd to check that tensorflow is correctly installed.
+* The output: b'Hello, TensorFlow!' in the above picture shows that tensorflow ran and was correctly installed.

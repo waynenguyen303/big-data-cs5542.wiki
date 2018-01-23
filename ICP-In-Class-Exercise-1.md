@@ -21,9 +21,6 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 * Zenhub plugin is installed through the browser.  Once installed, the user can add issues, use the board, and get reports on the Github website.  The Zenhub icon can be seen here by the address bar.
  
 
-
-
-
 ### C. IDE Installation
 - **IntelliJ**
 ![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(11).png)
@@ -36,3 +33,11 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 - **Android Studio**
 ![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(4).png)
        -UI of Android Studio.  Android Studio IDE needs a current JDK and SDK (can be auto installed). An AVD emulator is recommended to run android applications on the desktop.
+  
+
+### D. SBT, Maven, Python 3.x Installation
+![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(6).png)
+* Installation of SBT, Maven, and Python 3.x can differ per OS. (Follow instructions by OS)
+* Installed SBT version is 1.1.0
+* Installed Apache Maven version is 3.5.2
+* Installed Python version is 3.5.4

@@ -53,6 +53,7 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 ![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(8).png)
 * Tensorflow can be installed by using cmd or through an IDE.  
 * The script: 
+ 
        - >>>importtensorflowastf
  
        - >>>hello=tf.constant('Hello, TensorFlow!')

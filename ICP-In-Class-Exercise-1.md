@@ -18,4 +18,13 @@ by Wayne Nguyen (hhn26e@mail.umkc.edu) and Hongcheng Jiang (hjy74@mail.umkc.edu)
 
 ### B. ZenHub Plugin
 ![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(2).png)
-* Zenhub plugin is installed through the brower.  Once installed, the user can add issues, use the board, and get reports on the Github website.  The Zenhub icon can be seen here by the address bar.
+* Zenhub plugin is installed through the browser.  Once installed, the user can add issues, use the board, and get reports on the Github website.  The Zenhub icon can be seen here by the address bar.
+ 
+
+
+
+
+### C. IDE Installation
+- IntelliJ
+![](https://github.com/waynenguyen303/BigData/blob/master/ICP%20Documentation/ICE_1_ScreenShots/Screenshot%20(11).png)
+

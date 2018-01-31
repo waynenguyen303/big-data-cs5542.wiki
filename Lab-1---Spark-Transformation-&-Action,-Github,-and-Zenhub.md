@@ -11,7 +11,7 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 * If you are using IntelliJ and Scala, the spark library dependencies has to be set in the build.sbt file
 
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(19).png)
-* If you are using Pycharm and Python, the pyspark library has to be installed through settings-> project interpreter
+* If you are using Pycharm and Python, the pyspark library has to be installed through settings -> project interpreter
 
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(16).png)
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(17).png)

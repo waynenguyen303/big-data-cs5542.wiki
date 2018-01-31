@@ -35,7 +35,7 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 * The .saveAsTextFile() function makes a folder and puts all the data as a text file as seen here.
 
 ### - D. Results
-* So with the use of Spark, there are 943 unique userId's.  After filtering out the userIds that did not rank above 25 movies, there are 806 userIds left that did meet this criteria.  The whole code and output can be seen @  https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-1-source
+* So with the use of Spark, there are 943 unique userId's in the u.data file.  After filtering out the userIds that did not rank at least 26 movies (itemID), there are 806 userIds left that did meet this criteria.  The source code and output can be seen @  https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-1-source
 
 ***
 

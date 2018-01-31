@@ -41,3 +41,4 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 
 
 ## 2.  Create a Github Account  
+### -A. Create a source and documentation folder for the above question 1.

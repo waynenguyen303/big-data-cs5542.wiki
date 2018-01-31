@@ -6,7 +6,7 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 * Use the u.data file and write a Spark program to find the users who have rated more than 25 items.
   * This is a tab separated list of "user id | item id | rating | timestamp".
 
-A. Initialize Spark 
+**A. Initialize Spark**
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(15).png)
 * If you are using IntelliJ and Scala, the spark library dependencies has to be set in the build.sbt file
 

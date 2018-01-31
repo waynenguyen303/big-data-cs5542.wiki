@@ -30,5 +30,6 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 ### - C. Spark Action(s)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(26).png)
 * The above code snippet shows the .saveAsTextFile() function Spark action (other actions can be performed like .count(), .take() ).  This is the same for SCALA or Python.
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(27).png)
 * The .saveAsTextFile() function makes a folder and puts all the data as a text file as seen here.

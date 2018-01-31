@@ -1,4 +1,4 @@
-# Spark Transformations & Actions, Github, and Zenhub Demo
+# Spark Transformations & Actions, Github, and Zenhub
 By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 ***
 ## 1. Spark Transformations & Actions in SCALA and PYTHON

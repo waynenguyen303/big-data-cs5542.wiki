@@ -20,9 +20,13 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(17).png)
 * The above code snippet shows how to initialize Spark in Python, again the user will need to set the Hadoop_home path to winutils.exe for Windows users.
 
-### - B. Making an RDD and Transform it
+### - B. Making an RDD and Spark Transformations
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(22).png)
 * The above screenshot shows the code snippet of the .textFile() function to make an RDD in SCALA.  To transform the data, the .groupByKey() function is used to group the userId's to a list of movieID they have ranked.  The .filter() function is used to eliminate any userId/movie-list that did not rank above 25 movies.  A print out of the userId and the number of movies they have ranked can be seen here.  
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(23).png)
 * The above screenshot shows the same logic and functions but coded in Python.
+
+### - C. Spark Action(s)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(26).png)
+* The above code snippet shows the .saveAsTextFile() function Spark action.

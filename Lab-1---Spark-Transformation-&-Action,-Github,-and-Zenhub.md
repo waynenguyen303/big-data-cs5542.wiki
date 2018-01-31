@@ -40,10 +40,17 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 ***
 
 
-## 2.  Create a Github Account  
+## 2. Create a GitHub Account  
 ### -A. Create a source and documentation folder for the above question 1.
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(28).png)
 * Lab-1-source and Lab-1-documentation folders seen here in the Github website
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(29).png) 
 * Data can be synced using the Github desktop application.
+
+
+***
+
+
+## 3. Create a ZenHub Tool Account
+### -A. Create a board, 3 milestones, at least 5 issues and show the analytics graph.

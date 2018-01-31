@@ -41,7 +41,7 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 
 
 ## 2. Create a GitHub Account  
-### -A. Create a source and documentation folder for the above question 1.
+### - A. Create a source and documentation folder for the above question 1.
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(28).png)
 * Lab-1-source and Lab-1-documentation folders seen here in the Github website
 
@@ -53,4 +53,15 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 
 
 ## 3. Create a ZenHub Tool Account
-### -A. Create a board, 3 milestones, at least 5 issues and show the analytics graph.
+### - A. Create a board, 3 milestones, at least 5 issues and show the analytics graph.
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(30).png)
+* ZenHub board showing 7 issues with 3 milstones
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(31).png)
+* Burn down shot of first milestone.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(32).png)
+* Burn down shot of second milestone.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(33).png)
+* Burn down shot of third milestone.

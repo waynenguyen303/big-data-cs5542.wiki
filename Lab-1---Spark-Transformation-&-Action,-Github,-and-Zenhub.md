@@ -23,3 +23,6 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 ### - B. Making an RDD and Transform it
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(22).png)
 * The above screenshot shows the code snippet of the .textFile() function to make an RDD in SCALA.  To transform the data, the .groupByKey() function is used to group the userId's to a list of movieID they have ranked.  The .filter() function is used to eliminate any userId/movie-list that did not rank above 25 movies.  A print out of the userId and the number of movies they have ranked can be seen here.  
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-1-documentation/lab-1-screenshots/Screenshot%20(22).png)
+* The same functions are used in Python.

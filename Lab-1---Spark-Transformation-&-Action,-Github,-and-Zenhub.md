@@ -15,5 +15,4 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(16).png)
 * The above code snippit 
-![]
-(https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(17).png)
+![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(17).png)

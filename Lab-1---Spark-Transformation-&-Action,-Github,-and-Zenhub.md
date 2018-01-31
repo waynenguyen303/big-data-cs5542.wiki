@@ -18,3 +18,4 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 * For Windows users, if the Hadoop_Home path is not set in your environment parameters, it needs to be set by code or through the system environments to the winutils.exe file
        
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(17).png)
+* The above code snippet shows how to initialize Spark in Python, again the user will need to set the Hadoop_home path to winutils.exe

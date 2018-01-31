@@ -1,1 +1,1 @@
-Welcome to the CS5542 Big-Data wiki!
+Welcome to CS5542 Big-Data wiki!

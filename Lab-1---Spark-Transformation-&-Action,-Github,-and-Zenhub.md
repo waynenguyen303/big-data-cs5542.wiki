@@ -14,5 +14,7 @@ By Wayne Nguyen (Id: 18) and Hongcheng Jiang (ID: 6)
 * If you are using Pycharm and Python, the pyspark library has to be installed through settings -> project interpreter
 
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(16).png)
-* The above code snippit 
+* The above code snippet shows how to import the SparkContext, SparkConf and to initialize the Spark library in SCALA
+* If the Spark_Home path is not set in your environment parameters, it needs to be set by code or through the system environments
+ 
 ![](https://github.com/waynenguyen303/BigData/blob/master/Lab%201%20documentation/lab1%20screenshots/Screenshot%20(17).png)

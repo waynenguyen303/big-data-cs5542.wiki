@@ -8,6 +8,8 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * Split data into 70% training and 30% testing
    * Report Training Mean Square Error and Test Mean Square Error
 
-* **A. Import Linear Regression library and Parse Data**
+**A. Import Linear Regression library and Parse Data**
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(47).png)
+* See ICP 2 on how to configure Spark https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)
+* Import the pyspark.millab library to use the linear regression functions

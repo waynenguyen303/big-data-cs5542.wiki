@@ -35,3 +35,6 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Using the same code but now the lspa.data dataset, We can see that the training MSE is 7.4442.. and Test MSE is 7.4659..
 * This is a more reasonable MSE and shows that the code is correct.
 * Source code @ https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-3-source/ICE-3-python
+
+***
+### 2. K-Means Clustering

@@ -19,3 +19,6 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(49).png) 
 * A print out of the parsed data can be seen here in the console
+
+**B. Split data to Training and Test sets, Make a model, Get MSE**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(51).png)

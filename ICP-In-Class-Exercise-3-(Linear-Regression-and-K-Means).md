@@ -32,3 +32,5 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * As we can see here the MSE for the Training set is 1.764719..e+16 and MSE for Test set is 1.7779..e+16.  These are very huge numbers yet the Training and Test set MSE are very close to each other.  This means that the labeled column value has no meaning towards the values of the feature columns. Yet the data for the training and test set are similar for linear regression predictions.
 * To make sure that the code is correct, the lspa.data set is ran to see if the MSE becomes more reasonable.
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(52).png) 
+* Using the same code but now the lspa.data dataset, We can see that the training MSE is 7.4442.. and Test MSE is 7.4659..
+* This is a more reasonable MSE and shows that the code is correct.

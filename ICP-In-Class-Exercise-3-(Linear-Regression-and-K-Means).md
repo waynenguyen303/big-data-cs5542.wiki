@@ -22,3 +22,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **B. Split data to Training and Test sets, Make a model, Get MSE**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(51).png)
+* To split the data into random training and test sets, the .randomSplit() function is used to get 70% training dataset and 30% test dataset from the parsed data.
+* Next, to make the linear regression model, the .LinearRegressionWithSGD() function is used on the training and test data set with iterations set at 50 and step set as 0.000001. 
+* The linear regression model .predict() function can now be used to predict the if the label has any relationship to the features.
+* Finally, the MSE can be calculated by using the MSE formaula provided by the Apache Spark website @ https://spark.apache.org/docs/2.2.0/mllib-linear-methods.html 

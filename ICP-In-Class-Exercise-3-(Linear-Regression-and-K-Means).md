@@ -12,4 +12,10 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(47).png)
 * See ICP 2 on how to configure Spark https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)
-* Import the pyspark.millab library to use the linear regression functions
+* Import the pyspark.millab library to use the linear regression and LabelPoints functions
+* The 3D Road Network Data Set is formatted as: MapId, Longitude, Latitude, Altitude
+* First, initialize spark.  Then to parse the data correctly. Create the parse_point function to split the data by its commas and then using the LabelPoint() function to relate which column is the label and which ones is the features.
+* Using the .textFile() function to load the data as an RDD, use the .map() function and parse_point function to parse the data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(49).png) 
+* A print out of the parsed data can be seen here in the console

@@ -38,3 +38,6 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ***
 ### 2. K-Means Clustering
+* Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark) Data Set. https://umkc.box.com/s/82tetnw6ob9of7iuuchxj1p9u1srk95l
+   * Cluster the data into 3 and 4 classes
+   * Evaluate clustering by computing Within Set Sum of Squared Errors, Compare results

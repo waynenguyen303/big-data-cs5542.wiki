@@ -21,8 +21,14 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * A print out of the parsed data can be seen here in the console
 
 **B. Split data to Training and Test sets, Make a model, Get MSE**
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(51).png)
 * To split the data into random training and test sets, the .randomSplit() function is used to get 70% training dataset and 30% test dataset from the parsed data.
 * Next, to make the linear regression model, the .LinearRegressionWithSGD() function is used on the training and test data set with iterations set at 50 and step set as 0.000001. 
 * The linear regression model .predict() function can now be used to predict the if the label has any relationship to the features.
 * Finally, the MSE can be calculated by using the MSE formaula provided by the Apache Spark website @ https://spark.apache.org/docs/2.2.0/mllib-linear-methods.html 
+
+**C. Results**
+* As we can see here the MSE for the Training set is 1.764719..e+16 and MSE for Test set is 1.7779..e+16.  These are very huge numbers yet the Training and Test set MSE are very close to each other.  This means that the labeled column value has no meaning towards the values of the feature columns. Yet the data for the training and test set are similar for linear regression predictions.
+* To make sure that the code is correct, the lspa.data set is ran to see if the MSE becomes more reasonable.
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(52).png) 

@@ -64,3 +64,5 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(57).png)
 * Results for 4 clusters and its console print out
+
+As we can see here with these two results page, the WSSSE for 3 clusers is 8.58246..e+14 and the WSSSE for 4 clusters is 6.55128.e+14.  This means that both errors for this data set is very huge but the 4 clusters error is better than 3 clusters making it a better fit for the data.  Again, for the large WSSSE values, this could mean that the labeled value has no relationship to the feature values. As for the console print out, we can see which cluster the data row is being used in by its last number ([1.44552912E8,9.3498486,56.7408757,17.0527715677876],1) <-- .

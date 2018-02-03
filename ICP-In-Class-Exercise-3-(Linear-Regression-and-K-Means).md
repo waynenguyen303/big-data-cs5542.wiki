@@ -56,3 +56,11 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Next, the values for the clusters and iterations are set.  Then the KMeans.train() function is used to make the model.
 * The Within set sum squared error(WSSSE) can be calculated by using the .computeCost() function.
 * Print to console the results or save to file.
+
+**C. Results**
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(58).png)
+* Results for 3 clusters and its console print out
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(57).png)
+* Results for 4 clusters and its console print out

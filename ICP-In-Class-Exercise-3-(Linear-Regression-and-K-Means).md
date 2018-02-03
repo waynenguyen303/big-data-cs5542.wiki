@@ -44,4 +44,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * Evaluate clustering by computing Within Set Sum of Squared Errors, Compare results
 
 **A. Importing mllib library and Initialize Spark**
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(54).png)
+* Import the appropriate libraries to use the KMeans functions.  Be sure to add the correct library dependencies in the build.sbt file.  See ICP 2 for instructions.
+* Again, initialize spark.

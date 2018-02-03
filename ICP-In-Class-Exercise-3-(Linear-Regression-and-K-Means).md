@@ -48,3 +48,11 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(54).png)
 * Import the appropriate libraries to use the KMeans functions.  Be sure to add the correct library dependencies in the build.sbt file.  See ICP 2 for instructions.
 * Again, initialize spark.
+
+**B. Parse data, make KMeans model per value of cluster, WSSSE**
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(56).png)
+* First we load the file to make an RDD and then split the RDD on the comma character and use the .dense() function to format the data into the correct KMeans format.
+* Next, the values for the clusters and iterations are set.  Then the KMeans.train() function is used to make the model.
+* The Within set sum squared error(WSSSE) can be calculated by using the .computeCost() function.
+* Print to console the results or save to file.

@@ -38,7 +38,10 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Scala Source Code @ https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-3-source/ICE-3-scala/src/main/scala
 
 ***
-### 2. K-Means Clustering
+### 2. K-Means Clustering in Scala
 * Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark) Data Set. https://umkc.box.com/s/82tetnw6ob9of7iuuchxj1p9u1srk95l
    * Cluster the data into 3 and 4 classes
    * Evaluate clustering by computing Within Set Sum of Squared Errors, Compare results
+
+**A. Importing mllib library and Initialize Spark**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-3-documentation/ICE-3-screenshots/Screenshot%20(54).png)

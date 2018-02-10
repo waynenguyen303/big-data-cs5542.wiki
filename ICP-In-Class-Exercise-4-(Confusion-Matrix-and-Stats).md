@@ -34,5 +34,14 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(74).png)
 * Terminology: True Positive = TP, True Negative = TN, False Positive = FP, False Negative = FN 
 * The accuracy is not manually calculated here but it shows that the .ACC function can be used to get the confusion matrix accuracy.  To manually get the accuracy, 'accuracy' = (TP+TN)/(TP+TN+FP+FN)  
-* The Misclassification Rate or Error Rate is computed by adding all the false positive and false negative together and then dividing by the total number of values (n). So 'error rate' = (FP+FN)/n
+* The Misclassification Rate or Error Rate is computed by adding all the false positive and false negative together and then dividing by the total number of values, n = (TP+TN+FP+FN). So 'error rate' = (FP+FN)/n
 * For the True Positive Rate (TPR) = TP/(TP+FN)
+* For the False Positive Rate (FPR) = FP/(FP+TN)
+* For Specificity (TNR) = TN/(TN+FP)
+* For Precision (PPV) = TP/(TP+FP)
+* For Prevalence = (TP+FN)/n
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(75).png)
+* Here we can see the print out of the manually coded confusion matrix statistics as described above.  These manually coded statistics matches the automated print out when the .print_stats() function was used.  This verifies that our manually coded stats is correct.
+
+### Source @ https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-4-source

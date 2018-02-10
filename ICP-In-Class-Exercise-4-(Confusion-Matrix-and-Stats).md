@@ -14,4 +14,7 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
 **A. Importing a confusion matrix library and Initialization (Python)**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(71).png)
 * For this demonstration, the "pandas_confusion" library and "BinaryConfusionMatrix" method is imported to make a confusion matrix on the expected and predicted variables.  (See ICP 2 wiki to learn how to import libraries https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program))
-* Since the values of the variables are binary (man, woman), the "BinaryConfusionMatrix" method is used.  If the values of the expected/predicted are more than 2, the "pandas-ml" library and the "ConfusionMatrix" method should be used instead.  
+* Since the values of the variables are binary (man, woman), the "BinaryConfusionMatrix" method is used.  If the values of the expected/predicted are more than 2, the "pandas_ml" library and the "ConfusionMatrix" method should be used instead.  
+* To make the confusion matrix, simply call the method and in its parameters enter the expected and predicted variables as seen above.  With this method, we can now use the .print_stats() function to see the confusion matrix statistics that come with the method.
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(72).png)
+   * Here we can see the statistics of the confusion matrix on the expected and predicted variables.  Lots of information can be seen here like the number of True Positive (TP) = 4, True Negative (TN) = 3, Accuracy (ACC) = 0.7 and so on 

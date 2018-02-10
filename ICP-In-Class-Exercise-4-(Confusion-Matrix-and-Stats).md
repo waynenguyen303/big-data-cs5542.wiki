@@ -32,4 +32,7 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
 **B. Manually Compute Accuracy, Error Rate, True Positive Rate, False Positive Rate, Specificity, Precision, and Prevalence.**
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(74).png)
-* The accuracy is not manually calculated here but it shows that the .ACC function can be used to get the confusion matrix accuracy.  To manually get the accuracy, "accuracy" = (TP+TN)/(TP+TN+FP+FN)  
+* Terminology: True Positive = TP, True Negative = TN, False Positive = FP, False Negative = FN 
+* The accuracy is not manually calculated here but it shows that the .ACC function can be used to get the confusion matrix accuracy.  To manually get the accuracy, 'accuracy' = (TP+TN)/(TP+TN+FP+FN)  
+* The Misclassification Rate or Error Rate is computed by adding all the false positive and false negative together and then dividing by the total number of values (n). So 'error rate' = (FP+FN)/n
+* For the True Positive Rate (TPR) = TP/(TP+FN)

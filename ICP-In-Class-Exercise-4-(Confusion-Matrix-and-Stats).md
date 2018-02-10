@@ -6,10 +6,12 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
 ### 1. Confusion Matrix Case Study
 * We have a test dataset of 10 records with expected outcomes and a set of predictions. Calculate the Confusion Matrix for the below data(using code).
 
-       Expected = [man,woman,man,man,woman,woman,man,man,woman,man] 
+       Expected = [man, man, woman, man, woman, woman, woman, man, man, woman] 
 
-       Predicted = [woman,woman,woman,woman,man,man,man,woman,woman,woman]
+       Predicted = [woman, man, woman, man, man, woman, woman, man, woman, woman]
 * From the confusion matrix compute: Accuracy, Error Rate, True Positive Rate, False Positive Rate, Specificity, Precision, and Prevalence. 
+
+***
 
 **A. Importing a confusion matrix library and Initialization (Python)**
 
@@ -25,4 +27,9 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
 * Using this python line "print("\nConfusion matrix: \n%s" % con + "\n")", we can print to console the real confusion matrix.  Here the 'man' value is considered negative and the 'woman' value is considered positive.  Depending on the library used, this can be reversed and how they are printed out. 
 
 
+***
+
 **B. Manually Compute Accuracy, Error Rate, True Positive Rate, False Positive Rate, Specificity, Precision, and Prevalence.**
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(74).png)
+* The accuracy is not manually calculated here but it shows that the .ACC function can be used to get the confusion matrix accuracy.  To manually get the accuracy, "accuracy" = (TP+TN)/(TP+TN+FP+FN)  

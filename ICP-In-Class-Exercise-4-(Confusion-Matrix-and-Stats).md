@@ -10,3 +10,5 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
 
        Predicted = [woman,woman,woman,woman,man,man,man,woman,woman,woman]
 * From the confusion matrix compute: Accuracy, Error Rate, True Positive Rate, False Positive Rate, Specificity, Precision, and Prevalence. 
+
+

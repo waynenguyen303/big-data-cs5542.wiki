@@ -12,6 +12,7 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
 * From the confusion matrix compute: Accuracy, Error Rate, True Positive Rate, False Positive Rate, Specificity, Precision, and Prevalence. 
 
 **A. Importing a confusion matrix library and Initialization (Python)**
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(71).png)
 * For this demonstration, the "pandas_confusion" library and "BinaryConfusionMatrix" method is imported to make a confusion matrix on the expected and predicted variables.  (See ICP 2 wiki to learn how to import libraries https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program))
 * Since the values of the variables are binary (man, woman), the "BinaryConfusionMatrix" method is used.  If the values of the expected/predicted are more than 2, the "pandas_ml" library and the "ConfusionMatrix" method should be used instead.  
@@ -22,3 +23,6 @@ by Wayne Nguyen (ID: 18) and Hongcheng Jiang (ID: 6)
  
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-4-documentation/ICE-4-screnshots/Screenshot%20(73).png)
 * Using this python line "print("\nConfusion matrix: \n%s" % con + "\n")", we can print to console the real confusion matrix.  Here the 'man' value is considered negative and the 'woman' value is considered positive.  Depending on the library used, this can be reversed and how they are printed out. 
+
+
+**B. Manually Compute Accuracy, Error Rate, True Positive Rate, False Positive Rate, Specificity, Precision, and Prevalence.**

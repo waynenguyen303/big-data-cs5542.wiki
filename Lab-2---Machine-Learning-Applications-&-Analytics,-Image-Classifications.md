@@ -52,5 +52,13 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * Naive Bayes, Random Forest, and Decision Trees
 * Compare and Contrast accuracies
 
+### -A. Data Collection
+* For our project we are focusing on the fashion industry and their e-commerce through images.  A collection of shirts, shoes, hats, suits, watches, Adidas, dresses, pants, and coats images were taken from the internet with and without models.  These images were further broken down for training and testing purposes.  For some of the testing images, they were resize for uniformity and hopefully better prediction of the image.
+
+### -B. Classification of Images by Naive Bayes, Random Forest, and Decision Trees algorithm
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(105).png)
+* For all the images in the data set, they were ran thru an application given to us in class.  Necessary adjustments to the code was needed to run each classification algorithm separately.  Importation of the necessary libraries is also a must. See source folder for all the adjustment and necessary commenting out of code.
+
+### -C. Results of Classification Algorithms on the Fashion Data Set
 
   

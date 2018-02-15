@@ -29,11 +29,17 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ### - F. Video to Image Annotation Results
 * All data analysis results can be seen here @ https://github.com/waynenguyen303/big-data-cs5542/tree/master/lab-2-source/python%20video%20analysis/vid-analysis-results
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(98).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(101).png)
 * Results of the clothing video.  This short video about a woman in a store looking at some clothes on a rack. Since the camera never moved in this video, it only made one main frame image.  So this means that the word count summary really doesn't help us analyze this video since each word only happened once, but still available to see. The most accurate word at 97.7% was "indoors".  Next is "shelf" at 93.2%, then "house" at 92.8%.  So with these analytic results, we really didn't describe what was on the video.  It would help if there was more main frame images, and we can see that this is one of the downfall of the main frame application and needs to be tinkered with.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(100).png)
-* Results of the black dress video.  This short video is a woman walking in an industrial zone in a black dress and it is daylight outside.   
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(102).png)
+* Results of the black dress video.  This short video is a woman walking in an industrial zone in a black dress and it is daylight outside.   Here we can see the main frame images that the application made is mostly real dark.  This was when the video transition from a black screen to the woman walking.  Again probably since the only time the camera "moved" was when it transitioned. The only main frames the application made was of the transition, making most of the images dark.  This kind of main frame acquisition needs to be further refined in the application to better pick up more important key frames. For the python data analysis, the most accurate word was "moon" at 98.6% but the video was in the daytime.  The most ranked words came out to be "no person", "art", "people", and "light" that happened at 17 times.  Again these annotations really didn't help us truly describe what the video was about.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(103).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(104).png)
+* Results of the man video.  This video is about a man in a white space taking on and off his jacket.  
 
   

@@ -60,5 +60,18 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * For all the images in the data set, they were ran thru an application given to us in class.  Necessary adjustments to the code was needed to run each classification algorithm separately.  Importation of the necessary libraries is also a must. See source folder for all the adjustment and necessary commenting out of code. https://github.com/waynenguyen303/big-data-cs5542/blob/master/lab-2-source/image_classification_Windows/src/main/scala/IPApp.scala
 
 ### -C. Results of Classification Algorithms on the Fashion Data Set
+* Random Forest classification 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(106).png)
+   * Accuracy = 17.78%
+
+* Decision Trees Classification
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(107).png)
+   * Accuracy = 11.1%
+
+* Naive Bayes Classification
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(87).png)
+   * Accuracy = 17.8%
+
+* sdf
 
   

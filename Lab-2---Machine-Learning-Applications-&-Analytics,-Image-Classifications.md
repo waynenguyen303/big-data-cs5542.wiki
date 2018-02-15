@@ -18,3 +18,5 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ### - C. Image Annotation by Clarifai ML
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(93).png)
+* Given the image annotation application, insert your Clarifai API key (appID and appSecret) highlighted in blue.  Then execute the application to a corresponding main frame image folder.  Once executed, the Clarifai machine learning algorithm will decide what the images are most likely to be and add annotations to the corresponding spots.
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(96).png) 

@@ -40,6 +40,11 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(103).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(104).png)
-* Results of the man video.  This video is about a man in a white space taking on and off his jacket.  
+* Results of the man video.  This video is about a man in a white space taking on and off his jacket.  Here we can see that the most accurate word is "abstract" at 99.3% that appeared twice. Then "art" at 98.5%, then "man" at 97.7%.  So here, the annotation finally made one description segment of the video.  Yet for the word count "people" can in first then "one" then "outdoors".  These descriptions are sort of all over the place and again truly not describing the video.
+
+* All in all, we can see that video to image annotation with these applications did not do a very good job at describing what is on the video.  Further work needs to be done to further capture better main frames so that the annotations of the video images can help it better describe whats truly on it.  
+
+***
+ 
 
   

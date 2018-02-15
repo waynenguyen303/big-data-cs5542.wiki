@@ -44,6 +44,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 * All in all, we can see that video to image annotation with these applications did not do a very good job at describing what is on the video.  Further work needs to be done to further capture better main frames so that the annotations of the video images can help it better describe whats truly on it.  
 
+**Source ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/lab-2-source/clarifai-given/src/main/java, https://github.com/waynenguyen303/big-data-cs5542/tree/master/lab-2-source/python%20video%20analysis
 ***
  
 ## 2. Image Classifier Algorithms 
@@ -72,6 +73,9 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(87).png)
    * Accuracy = 17.8%
 
-* sdf
+* For images, these 3 classifiers did not do a very good job at predicting the test data set for our fashion features (hats, shirts, shoes, watches, etc.) We had a tie with the random forest and Naive Bayes classifiers at 17.78% and Decision trees at 11.1%.  All these prediction accuracy's are very low and from that we can see the limitations of these algorithms on images.  A deep learning algorithm with these machine learning algorithm might help the accuracy go up to a satisfactory range.  
+* Since the Naive Bayes and random forest classifiers were the same.  We had to look at the confusion matrix to make sure that the data entry and coding was correct and that for this data set, both of them had the same accuracy's.  
+
+**SOURCE ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/lab-2-source
 
   

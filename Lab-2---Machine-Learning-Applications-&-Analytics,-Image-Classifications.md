@@ -56,7 +56,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Compare and Contrast accuracies
 
 ### -A. Data Collection
-* For our project we are focusing on the fashion industry and their e-commerce through images.  A collection of shirts, shoes, hats, suits, watches, Adidas, dresses, pants, and coats images were taken from the internet with and without models.  These images were further broken down for training and testing purposes.  For some of the testing images, they were resize for uniformity and hopefully better prediction of the image.
+* For our project we are focusing on the fashion industry and their e-commerce through images.  A collection of shirts, shoes, hats, suits, watches, Adidas, dresses, pants, and coats images were taken from the internet with and without models.  These images were further broken down for training and testing purposes.  For some of the testing images, they were resize for uniformity and better prediction of the image.
 
 ### -B. Classification of Images by Naive Bayes, Random Forest, and Decision Trees algorithm
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(105).png)
@@ -75,8 +75,8 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(87).png)
    * Accuracy = 17.8%
 
-* For images, these 3 classifiers did not do a very good job at predicting the test data set for our fashion features (hats, shirts, shoes, watches, etc.) We had a tie with the random forest and Naive Bayes classifiers at 17.78% and Decision trees at 11.1%.  All these prediction accuracy's are very low and from that we can see the limitations of these algorithms on images.  A deep learning algorithm with these machine learning algorithm might help the accuracy go up to a satisfactory range.  
-* Since the Naive Bayes and random forest classifiers were the same.  We had to look at the confusion matrix to make sure that the data entry and coding was correct and that for this data set, both of them had the same accuracy's.  
+* For images, these 3 classifiers did not do a very good job at predicting the test data set for our fashion features (hats, shirts, shoes, watches, etc.) We had a tie with the random forest and Naive Bayes classifiers at 17.78% and Decision trees at 11.1%.  All these prediction accuracy are very low. For text based data sets, these 3 algorithms can be very accurate, but for images we can see the limitations of these algorithms.  A deep learning algorithm coupled with these machine learning algorithms might help the accuracy go up to a satisfactory range.  Also since the image data set is relatively small, this really hurts the prediction accuracy versus a deep learning algorithm.  As for what classifier to use out of these three, we would choose the random forest algorithm since it gave the highest accuracy.  Random forest also gives better use of the bag of words method implemented here versus the Naive Bayes method.  The only downside is that it is computationally expensive versus Naive Bayes. 
+* Since the Naive Bayes and random forest classifiers were the same.  We had to look at the confusion matrix to make sure that the data entry and coding was correct and that for this data set, both of them had the same accuracy.  
 
 **SOURCE ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/lab-2-source
 

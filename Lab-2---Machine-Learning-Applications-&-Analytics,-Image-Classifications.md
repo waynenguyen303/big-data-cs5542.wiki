@@ -9,4 +9,9 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ### - A.  Clarifai API Key
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(90).png)
-* The image annotation application will be using the Clarifai machine learning algorithm to annotate the main frames.  An API key needs to be created to use Clarifai's tools.
+* The image annotation application will be using the Clarifai machine learning algorithm to annotate the main frames.  An API key needs to be created to use Clarifai's tools. https://www.clarifai.com/
+
+### - B. Main (Key) Frames Application
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(92).png)
+* Given the main frame application, pertain at least 3 videos of the .mkv format (an online video converter can be used if the video is in another format like .mp4 or .mov) and place it into an input folder. To process the video and make its main frames, simply type the video of choice into the path variable as highlighted in blue.  Execute the application and the resulting main frame images will be made in the output folder.  
+* There are limitations to the size of the video that can be processed.  For this IDE, the memory heap gets overloaded if the video file is bigger than ~5 Mb and will crash the application.  

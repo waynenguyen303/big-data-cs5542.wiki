@@ -28,8 +28,12 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * With the annotations of the images saved as a text file, in python, I created a simple spark application to help analyze  the content of the video.  For each video, main frame images are made.  All of those images are then annotated and saved to one text file.  The code here will do a word count and rank the words in descending order.  The code also will rank the highest average accuracy of the annotations.  With these two ranking systems, we can see if the image annotations are truly correct with respect to the video or further work needs to be done with the machine learning algorithm.  Also with this we can possibly consider using this technique as an automated video describer if the algorithms consistently make the correct annotations.   
 
 ### - F. Video to Image Annotation Results
+* All data analysis results can be seen here @ https://github.com/waynenguyen303/big-data-cs5542/tree/master/lab-2-source/python%20video%20analysis/vid-analysis-results
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(98).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(101).png)
-* Results of the clothing video.  This short video about a woman in a store looking at some clothes on a rack. Since the camera never moved in this video, it only made one main frame image.  So this means that the word count summary really doesn't help us analyze this video since each word only happened once.
+* Results of the clothing video.  This short video about a woman in a store looking at some clothes on a rack. Since the camera never moved in this video, it only made one main frame image.  So this means that the word count summary really doesn't help us analyze this video since each word only happened once, but still available to see. The most accurate word at 97.7% was "indoors".  Next is "shelf" at 93.2%, then "house" at 92.8%.  So with these analytic results, we really didn't describe what was on the video.  It would help if there was more main frame images, and we can see that this is one of the downfall of the main frame application and needs to be tinkered with.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(100).png)
+* Results of the black dress video.  This short video is a woman walking in an industrial zone in a black dress and it is daylight outside.   
 
   

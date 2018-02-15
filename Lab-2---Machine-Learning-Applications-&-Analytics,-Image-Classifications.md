@@ -46,5 +46,11 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ***
  
+## 2. Image Classifier Algorithms 
+
+* Classify the images collected from a data set (for your project) using the below classification algorithms* 
+   * Naive Bayes, Random Forest, Decision Trees
+* Compare and Contrast accuracies
+
 
   

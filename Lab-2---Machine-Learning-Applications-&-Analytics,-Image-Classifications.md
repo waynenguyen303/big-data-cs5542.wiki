@@ -23,5 +23,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(96).png) 
 * With these annotations, the Clarifai machine learning algorithm also gives accuracy ratings to each annotation per image.  The results are printed out on to the console and also written as a text file for further data analysis.
 
-### - D. Image Data Analysis in Python
+### - D. Image Annotation Analysis in Python
+* ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(97).png)
+* With the annotations of the images saved as a text file, in python, I created a simple spark application to help analyze  the content of the video.  For each video, main frame images are made.  All of those images are then annotated and saved to one text file.  The code here will do a word count and rank the words in descending order.  The code also will rank the highest average accuracy of the annotations.  With these two ranking systems, we can see if the image annotations are truly correct with respect to the video or further work needs to be done with the machine learning algorithm.  Also with this we can possibly consider using this technique as an automated video describer if the algorithms consistently make the correct annotations.   
   

@@ -13,4 +13,9 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ## -A. Data Collection (Fashion Data Set Images)
 * For our project, we are focusing on the fashion industry and their e-commerce through images.  A collection of shirts, shoes, hats, suits, watches, Adidas, dresses, pants, and coats images were taken from the internet with and without human models. Each of these fashion features has around 100 images each to train and test the classification algorithms.  The test images was resized for uniformity and better prediction of the images.
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(116).png)
-* An example of the 'hat' data set. 
+   * An example of the 'hat' data set. 
+
+## -B. Classification of Images by Naive Bayes, Random Forest, and Decision Trees Algorithm
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-2-documentation/lab-2-screenshots/Screenshot%20(105).png)
+* For all the images in the data set, they were ran thru an application given to us in class.  Necessary adjustments to the code was needed to run each classification algorithm separately.  Importation of the necessary libraries is also a must. See source folder for all the adjustment and necessary commenting out of code. 
+* For statistical purposes, two different sizes of the data set was used to see how each classification algorithm would fare.  The 'data3' data set has around 30 images for each feature and the 'data4' data set has around 100 images for each feature.  **See here for data sets https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-5-source

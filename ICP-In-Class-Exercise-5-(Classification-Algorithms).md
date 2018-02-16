@@ -41,5 +41,6 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
       * Prediction Accuracy = 17.78%
 
 2. Confusion Matrix and Accuracy for 'data4' data set (100 images per feature)
+   ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(117).png)
    
    

@@ -11,4 +11,6 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ***
 ## -A. Data Collection (Fashion Data Set Images)
-* For our project, we are focusing on the fashion industry and their e-commerce through images.  A collection of shirts, shoes, hats, suits, watches, Adidas, dresses, pants, and coats images were taken from the internet with and without models. 
+* For our project, we are focusing on the fashion industry and their e-commerce through images.  A collection of shirts, shoes, hats, suits, watches, Adidas, dresses, pants, and coats images were taken from the internet with and without human models. Each of these fashion features has around 100 images each to train and test the classification algorithms.  The test images was resized for uniformity and better prediction of the images.
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(116).png)
+* An example of the 'hat' data set. 

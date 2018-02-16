@@ -43,6 +43,15 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
       * Prediction Accuracy = 17.78%
 
 2. Confusion Matrix and Accuracy for 'data4' data set (100 images per feature)
-   ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(117).png)
-   
+   ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(123).png)
+      * **Random Forest algorithm confusion matrix**
+      * Prediction Accuracy = 29.67%
+
+      ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(125).png)
+      * **Decision Tree algorithm confusion matrix**
+      * Prediction Accuracy = 19.78%
+
+   ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(122).png)
+      * **Naive Bayes algorithm confusion matrix**
+      * Prediction Accuracy = 16.48%   
    

@@ -38,7 +38,7 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
       * **Decision Tree algorithm confusion matrix**
       * Prediction Accuracy = 11.11%
 
-      ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(87).png)
+      ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(124).png)
       * **Naive Bayes algorithm confusion matrix**
       * Prediction Accuracy = 17.78%
 

@@ -56,4 +56,7 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(122).png)
       * **Naive Bayes algorithm confusion matrix**
       * Prediction Accuracy = 16.48%   
+
+### -F. Summary of Results
+* 
    

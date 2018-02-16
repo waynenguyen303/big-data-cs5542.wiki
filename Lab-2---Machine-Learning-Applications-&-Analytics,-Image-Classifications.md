@@ -72,7 +72,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * Accuracy = 11.1%
 
 * Naive Bayes Classification
-![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(87).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(124).png)
    * Accuracy = 17.8%
 
 * For images, these 3 classifiers did not do a very good job at predicting the test data set for our fashion features (hats, shirts, shoes, watches, etc.) We had a tie with the random forest and Naive Bayes classifiers at 17.78% and Decision trees at 11.1%.  All these prediction accuracy are very low. For text based data sets, these 3 algorithms can be very accurate, but for images we can see the limitations of these algorithms.  A deep learning algorithm coupled with these machine learning algorithms might help the accuracy go up to a satisfactory range.  Also since the image data set is relatively small, this really hurts the prediction accuracy versus a deep learning algorithm.  As for what classifier to use out of these three, we would choose the random forest algorithm since it gave the highest accuracy.  Random forest also gives better use of the bag of words method implemented here versus the Naive Bayes method.  The only downside is that it is computationally expensive versus Naive Bayes. 

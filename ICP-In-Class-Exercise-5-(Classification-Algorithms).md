@@ -29,6 +29,8 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * The classification algorithms will use these histograms to predict if the test image belongs to a certain feature or not (if this test image histogram belongs to the 'hat' feature). 
 
 ###  -D. Prediction Accuracy and Confusion Matrix on the data sets
+* The prediction accuracy for each algorithm is the summation of the main diagonal of the confusion matrix divided by total test images used.
+
 1.  Confusion Matrix and Accuracy for 'data3' data set (30 images per feature)  
    ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-5-documentation/ICE-5-screenshots/Screenshot%20(106).png)
       * **Random Forest algorithm confusion matrix**

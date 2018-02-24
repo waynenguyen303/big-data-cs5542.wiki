@@ -31,6 +31,9 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * To make test data, the 'ObjectFeatureExtraction' class will be used to make the numerical vector array of test images.  This class will save to the output folder as a .txt file also.
 * With all the necessary files in the output folder, we can now do some fuzzy classification.
 
+**Source output folder** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-6-source/FeatureExtraction/output
+
+**Source (Given) Java** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-6-source/FeatureExtraction/src/main/java 
 ### B. Fuzzy Classification with Naive Bayes and Random Forest
 * What is Fuzzy Classification?
    * 'Any method for classifying data that allows attributes to apply to objects by membership values, so that an object may be considered a partial member of a class. Class membership is usually defined on a continuous scale from zero to one, where zero is non-membership and one is full membership. Fuzzy classification may also be applied to geographic objects themselves, so that an object's boundary is treated as a gradated area rather than an exact line.'  GIS Dictionary @ https://support.esri.com/en/other-resources/gis-dictionary/term/fuzzy%20classification
@@ -42,3 +45,6 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(153).png)
 * Here we are using the random forest algorithm with the fuzzy classification.  The RF accuracy was pretty low with 33.33% or only getting one out of the three test images correct.  Of course RF algorithms suffer when the data set is small.  The confusion matrix shows that all three test images where put into the man category.  
+
+**Source (given) Scala** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-6-source/ImageClassification/src/main/scala
+**Source test and train data** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-6-source/ImageClassification/data

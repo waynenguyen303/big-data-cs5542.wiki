@@ -34,3 +34,4 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ### B. Fuzzy Classification with Naive Bayes and Random Forest
 * What is Fuzzy Classification?
    * 'Any method for classifying data that allows attributes to apply to objects by membership values, so that an object may be considered a partial member of a class. Class membership is usually defined on a continuous scale from zero to one, where zero is non-membership and one is full membership. Fuzzy classification may also be applied to geographic objects themselves, so that an object's boundary is treated as a gradated area rather than an exact line.'  GIS Dictionary @ https://support.esri.com/en/other-resources/gis-dictionary/term/fuzzy%20classification
+

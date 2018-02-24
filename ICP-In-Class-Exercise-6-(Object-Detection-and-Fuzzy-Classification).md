@@ -28,5 +28,9 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Once executed, we can see the application the detect the referenced images and then write the numerical representation (vector array) of this image to the 'features.txt' file.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(147).png)
-* To make test data, the 'ObjectFeatureExtraction'class will be used to make the numerical vector array of test images.  This class will save to the output folder as a .txt file also.
+* To make test data, the 'ObjectFeatureExtraction' class will be used to make the numerical vector array of test images.  This class will save to the output folder as a .txt file also.
 * With all the necessary files in the output folder, we can now do some fuzzy classification.
+
+### B. Fuzzy Classification with Naive Bayes and Random Forest
+* What is Fuzzy Classification?
+   * 'Any method for classifying data that allows attributes to apply to objects by membership values, so that an object may be considered a partial member of a class. Class membership is usually defined on a continuous scale from zero to one, where zero is non-membership and one is full membership. Fuzzy classification may also be applied to geographic objects themselves, so that an object's boundary is treated as a gradated area rather than an exact line.'  GIS Dictionary @ https://support.esri.com/en/other-resources/gis-dictionary/term/fuzzy%20classification

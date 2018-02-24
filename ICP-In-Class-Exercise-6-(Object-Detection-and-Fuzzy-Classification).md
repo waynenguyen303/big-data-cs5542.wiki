@@ -19,4 +19,10 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * From the key frames application, key frame images are made from the video.  For this object detection application, we would want to box the feature we want to classify.  Here we have a boxed picture of the jacket we want to detect.  These images should be imported to the data folder as well.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(143).png) 
-* The boxed images will be used as references in the object detection application.  The path name of the reference images needs to be added here as high-lighted in blue.  
+* The boxed images will be used as a references in the object detection application.  The path name of the reference images needs to be added here as high-lighted in blue. Here we added a hat, jacket, and man jpeg as reference.  
+* The object detection application can now be executed (using IDE - IntelliJ) and a vector array of numbers will be created in the output folder as the 'features.txt' file.  
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(149).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(150).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(151).png)
+* Once executed, we can see the application the detect the referenced images and then write the numerical representation (vector array) of this image to the 'features.txt' file.

@@ -25,7 +25,7 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(149).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(150).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(151).png)
-* Once executed, we can see the application the detect the referenced images and then write the numerical representation (vector array) of this image to the 'features.txt' file.
+* Once executed, we can see that the application detected the referenced images and will write the numerical representation (vector array) of this image to the 'features.txt' file.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-6-documentation/ICE-6-screenshots/Screenshot%20(147).png)
 * To make test data, the 'ObjectFeatureExtraction' class will be used to make the numerical vector array of test images.  This class will save to the output folder as a .txt file also.

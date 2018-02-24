@@ -47,4 +47,5 @@ by Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Here we are using the random forest algorithm with the fuzzy classification.  The RF accuracy was pretty low with 33.33% or only getting one out of the three test images correct.  Of course RF algorithms suffer when the data set is small.  The confusion matrix shows that all three test images where put into the man category.  
 
 **Source (given) Scala** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-6-source/ImageClassification/src/main/scala
+
 **Source test and train data** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-6-source/ImageClassification/data

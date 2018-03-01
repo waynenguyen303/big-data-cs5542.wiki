@@ -29,6 +29,10 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(218).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(180).png)
 * Wells the confusion matrix and accuracy of the decision tree algorithm did no any better than the random forest algorithm.  Both have the same accuracy of 11% and both had all there features into the coat row.  this could be understandable because they are similar algorithms but it leaves you with an unsatisfactory feeling that it should have done better.  Again its understandable that the data set was not big enough and too many of the features were too similar.  The coat has the highest accuracy out of all the categories with number 6 at 48% and number 1 with 63%.
+
+* E. Random Forest if every image was there own ctagory
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(227).png)
+* This was just for comparison if any images were closer to their real category versus there assigned number.  Alas, this feature extraction application needs some major revision if the categories are big.  With only a 1% accuracy rate, we can say that trees and forest are not well suited for this type of data extraction.    
 **Source spark programming** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/fuzzy-classificatioin/FeatureExtraction/src/main/java
 https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/fuzzy-classificatioin/ImageClassification/src/main/scala
 

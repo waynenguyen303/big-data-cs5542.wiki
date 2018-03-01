@@ -20,5 +20,14 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(1).png)
 * Above is a code snippet of the revised feature extraction code given in class.  It was adjusted so that it can iterate thru every image in each folder for all folders and label them according to their category.  The 10 training categories where then put into one text file.  We also left each image separately to see what it does to the accuracy and confusion matrix. 
 
+* C. Random Forest Results of the Spark feature extraction application
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(217).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(219).png)
+* For our data set, we choose 9 categorizes of clothing.  Adidas,coats, hats, dresses, shirts, shoes, pants, watches, and suits.  We tested 100 pictures in total but each image has a corresponding label and so here the confusion matrix only shows a 9x9 matrix.  It seams like the random forest algorithm categorized all the features into the coat section.  This gives us a very bad accuracy of 11.11%.  As we can see with the 5th and 6th images, they were ranked as a coat 51.7% and 48.5% of the time.  This could be because of how the shape of the coat is similar to shirts and suits and other dress items.
+
+* D. Decision Tree results of the Spark feature extraction application       
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(218).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(180).png)
+* Wells the confusion matrix and accuracy of the decision tree algorithm did no any better than the random forest algorithm.  Both have the same accuracy of 11% and both had all there features into the coat row.  this could be understandable because they are similar algorithms but it leaves you with an unsatisfactory feeling that it should have done better.  Again its understandable that the data set was not big enough and too many of the features were too similar.  The coat has the ahighest accuracy out of all the categories 
 
 

@@ -28,6 +28,9 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * D. Decision Tree results of the Spark feature extraction application       
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(218).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(180).png)
-* Wells the confusion matrix and accuracy of the decision tree algorithm did no any better than the random forest algorithm.  Both have the same accuracy of 11% and both had all there features into the coat row.  this could be understandable because they are similar algorithms but it leaves you with an unsatisfactory feeling that it should have done better.  Again its understandable that the data set was not big enough and too many of the features were too similar.  The coat has the ahighest accuracy out of all the categories 
+* Wells the confusion matrix and accuracy of the decision tree algorithm did no any better than the random forest algorithm.  Both have the same accuracy of 11% and both had all there features into the coat row.  this could be understandable because they are similar algorithms but it leaves you with an unsatisfactory feeling that it should have done better.  Again its understandable that the data set was not big enough and too many of the features were too similar.  The coat has the highest accuracy out of all the categories with number 6 at 48% and number 1 with 63%.
+
+2. Android Object Detection Application with Clarifai API
+
 
 

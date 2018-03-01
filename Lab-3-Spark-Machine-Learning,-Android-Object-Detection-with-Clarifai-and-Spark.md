@@ -29,6 +29,8 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(218).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(180).png)
 * Wells the confusion matrix and accuracy of the decision tree algorithm did no any better than the random forest algorithm.  Both have the same accuracy of 11% and both had all there features into the coat row.  this could be understandable because they are similar algorithms but it leaves you with an unsatisfactory feeling that it should have done better.  Again its understandable that the data set was not big enough and too many of the features were too similar.  The coat has the highest accuracy out of all the categories with number 6 at 48% and number 1 with 63%.
+**Source spark programming** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/fuzzy-classificatioin/FeatureExtraction/src/main/java
+https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/fuzzy-classificatioin/ImageClassification/src/main/scala
 
 ***
 
@@ -48,6 +50,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(223).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(224).png)
 * Here was can see that Clarifai is pretty accurate with there feature predictions.  We have a dress at 99.5% percent, a suit at 99%, and a shirt at 98%.  That is a lot better than the 11.1% the random forest and decision tree algorithms had from above.  Although one advantage Clarifai does have is data volume.  Predictions are always problematically better when you have millions of data points to compare and analyze.  The good thing is that even with big companies investing a lot of money for this data.  There is still no much out there and so many more ways to improve.
+**Source andriod claifia** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/android-clarifai-spark-object%20detection/app/src/main/java/com/example/waynage7/CS5542_lab3
 
 * B. Fuzzy Classification with Spark API
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(225).png)
@@ -55,7 +58,8 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * For this task, we were given a spark api application.  When using the spark API as a server,do fuzzy classification and predictions on the image to see if the outcomes are as good as with the Clarifai API.  
 * Had issues connecting to the Spark Api sever.
 
+**Source Spark API ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/spark-api-server/ImageClassification/image_classification
   
-
+**Source All** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source
 
 

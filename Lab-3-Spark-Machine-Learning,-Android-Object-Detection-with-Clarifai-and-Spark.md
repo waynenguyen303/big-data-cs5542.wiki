@@ -60,7 +60,7 @@ https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/fuzzy
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(225).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(226).png)
 * For this task, we were given a spark api application.  When using the spark API as a server,do fuzzy classification and predictions on the image to see if the outcomes are as good as with the Clarifai API.  
-* Had issues connecting to the Spark Api sever.
+* Having had some issues connecting to the Spark Api sever through android studio, we opted to go with ionic and AngularJs platform to connect to the spark API.  This way, we can still be able to use android in a limited but at least we dont have to deal with two technologies that are not compatible. AKKA uses a payload format that android can not handle yet.   
 
 **Source Spark API ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-3-source/spark-api-server/ImageClassification/image_classification
   

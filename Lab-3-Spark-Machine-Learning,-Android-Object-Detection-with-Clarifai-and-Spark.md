@@ -50,7 +50,12 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Here was can see that Clarifai is pretty accurate with there feature predictions.  We have a dress at 99.5% percent, a suit at 99%, and a shirt at 98%.  That is a lot better than the 11.1% the random forest and decision tree algorithms had from above.  Although one advantage Clarifai does have is data volume.  Predictions are always problematically better when you have millions of data points to compare and analyze.  The good thing is that even with big companies investing a lot of money for this data.  There is still no much out there and so many more ways to improve.
 
 * B. Fuzzy Classification with Spark API
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(225).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(226).png)
+* For this task, we were given a spark api application.  When using the spark API as a server,do fuzzy classification and predictions on the image to see if the outcomes are as good as with the Clarifai API.  
+* Had issues connecting to the Spark Api sever.
 
+  
 
 
 

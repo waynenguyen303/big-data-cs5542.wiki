@@ -37,4 +37,16 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Fuzzy image classificaiton though the spark API
 
 
+***
+* A. Android Studio and Clarifai integration
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(220).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(221).png)
+* Mobile technology has forever changed the world.  Almost everyone has a powerful learning machine in their hands and the willingness to share that with everyone.  This means that more and faster data is available just for the taking and with that we can make the world a better, more connected place.  
+* With this application, the user can use the camera to take and save pictures or use the images they have in thier gallery to connect to the Clarifai API machine learning tool and see how accurate big data has become.  
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(222).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(223).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(224).png)
+
+
 

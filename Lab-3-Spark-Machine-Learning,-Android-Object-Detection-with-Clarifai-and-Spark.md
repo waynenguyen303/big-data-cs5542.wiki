@@ -5,7 +5,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ***
 ## 1. Spark Machine Learning Programming
 * Image classification and object detection with our project data sets.
-* Handlw fuzzy classification/ object detection on Naives Bayes and Random forest.
+* Handle fuzzy classification/ object detection on Naives Bayes and Random forest.
 * Report the accuracy and confusion matrix obtained.     
 
 
@@ -18,7 +18,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * As seen here, training images were cropped and hand picked for best clarity. Non-human pictures were also selected for the best feature extraction possible. 
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(1).png)
-* Above is a code snippet of the revised feature extraction code given in class.  It was adjusted so that it can iterate thru every image in each folder for all folders and label them according to their category.  The 10 training categories where then put into one text file.  We also left each image separately to see what it does to the accuracy and confusion matrix. 
+* Above is a code snippet of the revised feature extraction code given in class.  It was adjusted so that it can iterate thru every image in each folder for all folders and label them according to their category.  The 9 training categories where then put into one text file.  We also left each image separately to see what it does to the accuracy and confusion matrix. 
 
 * C. Random Forest Results of the Spark feature extraction application
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(217).png)
@@ -28,7 +28,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * D. Decision Tree results of the Spark feature extraction application       
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(218).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(180).png)
-* Wells the confusion matrix and accuracy of the decision tree algorithm did no any better than the random forest algorithm.  Both have the same accuracy of 11% and both had all there features into the coat row.  this could be understandable because they are similar algorithms but it leaves you with an unsatisfactory feeling that it should have done better.  Again its understandable that the data set was not big enough and too many of the features were too similar.  The coat has the highest accuracy out of all the categories with number 6 at 48% and number 1 with 63%.
+* Wells the confusion matrix and accuracy of the decision tree algorithm did no any better than the random forest algorithm.  Both have the same accuracy of 11% and both had all there features into the coat column.  this could be understandable because they are similar algorithms but it leaves you with an unsatisfactory feeling that it should have done better.  Again its understandable that the data set was not big enough and too many of the features were too similar.  The coat has the highest accuracy out of all the categories with number 6 at 48% and number 1 with 63%.
 
 * E. Random Forest if every image was there own ctagory
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-3-documentation/lab-3-screeshots/Screenshot%20(227).png)

@@ -15,4 +15,9 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * c. Absolute Mean Square Loss Difference.
 
 ***
+* - A. Setting Project Interpreter
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Interpreter.png)
+*  We need to change the Project Interpreter to python.exe of Anaconda3. Beside, we need add tensor flow and numpy. 
 
+* - B. Implement Tensor Flow Program with and without noise
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Screenshot%20(154).png)

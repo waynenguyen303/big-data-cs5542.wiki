@@ -8,3 +8,11 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
        
       trX = np.linespace(0,10,100)
       trY = 4*trX+6
+
+* report its 
+   * a. Training cost
+   * b. Testing cost 
+   * c. Absolute Mean Square Loss Difference.
+
+***
+

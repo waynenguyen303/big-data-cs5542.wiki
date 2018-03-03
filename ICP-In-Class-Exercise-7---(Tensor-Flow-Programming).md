@@ -15,15 +15,15 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * c. Absolute Mean Square Loss Difference.
 
 ***
-**-A. Setting Project Interpreter**
+**-A. Setting Project Interpreter for Pycharm**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Interpreter.png)
 
-*  We need to change the Project Interpreter to python.exe of Anaconda3. Beside, we need add tensor flow and numpy. 
+*  In the settings, in the Project Interpreter, add tensor flow and numpy. See ICP 2 for detailed instructions https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)
 
 **-B. Implement Tensor Flow Program with and without noise**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Screenshot%20(154).png)
 
-* Without noise, replace the trX and trY variable to the new values. Delete or comment out the old values as sen above.
+* Without noise, replace the trX and trY variable to the new values. Delete or comment out the old values as seen above.
    * The training cost = 5.4397777e-08 W = 4.0000577 b= 5.999428
    * The testing cost = 1.5344616
    * Absolute Mean Square Loss Difference = 1.5344616

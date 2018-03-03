@@ -35,4 +35,7 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * Absolute Mean Square Loss Difference = 3.9162352
 
 
+**Source given** https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-source/LinearRegression.py
+
+
 

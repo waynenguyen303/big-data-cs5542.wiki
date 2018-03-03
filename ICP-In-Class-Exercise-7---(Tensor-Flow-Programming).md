@@ -34,6 +34,9 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * The testing cost = 3.916241
    * Absolute Mean Square Loss Difference = 3.9162352
 
+**-C. Results**
+* Pretty simple results here.  The lower the training and test cost the better the better the fit between the X input (trX) and the true Y (trY).  This is the done by measuring the difference or entropy of the values and getting the cost.  Here we can see that without noise the training and test cost is lower than with noise.  The absolute mean square loss difference is just the error rate between the input X value and the true Y values.  Again the lower the error rate the better the fit.  Of course if the cost and error rate is 0, the fit is too perfect and reevaluation of the code or input values needs to be considered.
+
 
 **Source given** https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-source/LinearRegression.py
 

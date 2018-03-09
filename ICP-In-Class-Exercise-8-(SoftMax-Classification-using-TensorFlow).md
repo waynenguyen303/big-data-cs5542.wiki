@@ -43,4 +43,7 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Graphical representation of logistic regression versus SoftMax regression. In softmax regression (SMR), we replace the sigmoid logistic function by the so-called softmax function φ.
 
 **-E. Placeholders and feed_dict**
-* Placeholders are
+* Placeholders in SoftMax is an object whose value you can specify only later. 
+To specify values for a placeholder, you can pass in values by using a “feed dictionary” (feed_dict method). The feed_dict method will feed the data to these placeholders when running the session. When specifying operations for computation, you are telling TensorFlow how to construct a computational graph. The computational graph can have some placeholders whose values you will specify only later. When the session is ran, you are telling TensorFlow to execute the computational graph.
+
+**Source: ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-8-source/MNIST_SOFTMAX

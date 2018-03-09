@@ -21,8 +21,13 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Given the TensorFlow application, first train the Mnist data set model.  The model then can be tested using SoftMax and logistic regression.  Adjustment to the application and an unzipped version of the Mnist data set is needed for logistic regression.  See source code @  https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-source/MNIST_SOFTMAX/mnist_test.py for implementation.
 
 **-C. TensorFlow Board**
-* Using the command shell, go to the logs folder of the TensorFlow application.  Type 'tensorfow --logdir=train' to start TensorFlow board localhost. 
+* Using the command shell, go to the logs folder of the TensorFlow application.  Type 'tensorboard --logdir=train' to start TensorFlow board localhost. 
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(172).png)
-* Distribution graphs of the tensors
+* Distribution graphs of the tensors.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(173).png)
+* Histograms of the tensors.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(174).png)
+* Scalar graphs.  Here we can see the cross entropy of the tensors.  When first initiated, the Mnist data set starts off with a cross entropy of ~2.3 and with more training of the data set settles to ~1.6.  The lower the cross entropy the better the fit and accuracy of the data set.  Cross entropy can be used to define the loss function in machine learning and optimization.

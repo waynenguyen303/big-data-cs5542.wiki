@@ -18,4 +18,11 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **-B. Implement TensorFlow application for Logistic and SoftMax Regression**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(171).png)
-* Given the TensorFlow application, first train the Mnist data set model.  The model then can be tested using SoftMax and logistic regression.  Adjustment to the application and an unzipped version of the Mnist data set is needed for logistic regression.  See source code @  https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-source/MNIST_SOFTMAX/mnist_test.py for implemetation.
+* Given the TensorFlow application, first train the Mnist data set model.  The model then can be tested using SoftMax and logistic regression.  Adjustment to the application and an unzipped version of the Mnist data set is needed for logistic regression.  See source code @  https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-source/MNIST_SOFTMAX/mnist_test.py for implementation.
+
+**-C. TensorFlow Board**
+* Using the command shell, go to the logs folder of the TensorFlow application.  Type 'tensorfow --logdir=train' to start TensorFlow board localhost. 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(172).png)
+* Distribution graphs of the tensors
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(173).png)

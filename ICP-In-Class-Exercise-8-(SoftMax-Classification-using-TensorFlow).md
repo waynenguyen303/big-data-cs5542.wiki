@@ -34,7 +34,13 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **-D. SoftMax and Logistic Regression Results**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(170).png)
-* 
+* Above is a console read out of the SoftMax and logistic regression accuracy.  The SoftMax accuracy is 90.87% and the logistic accuracy is 91.73%.  This makes logistic regression slightly better than Softmax regression.  This confirms its algorithms as SoftMax is a lighter, generalization version of logistic regression.  SoftMax is used for multi-class classification while logistic is used for binary classification.        
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(169).png)
 * Confusion Matrix of Mnist data set using logistic regression.  Here we can see that the most accurate number predicted is '1' with an accuracy of 98.3%, the least is number '5' with 84.5%.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(1601).png)
+* Graphical representation of logistic regression versus SoftMax regression. In softmax regression (SMR), we replace the sigmoid logistic function by the so-called softmax function φ.
+
+**-E. Placeholders and feed_dict**
+* Placeholders are

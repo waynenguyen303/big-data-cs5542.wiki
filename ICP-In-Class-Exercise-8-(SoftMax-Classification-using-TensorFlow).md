@@ -30,4 +30,11 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Histograms of the tensors.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(174).png)
-* Scalar graphs.  Here we can see the cross entropy of the tensors.  When first initiated, the Mnist data set starts off with a cross entropy of ~2.3 and with more training of the data set settles to ~1.6.  The lower the cross entropy the better the fit and accuracy of the data set.  Cross entropy can be used to define the loss function in machine learning and optimization.
+* Scalar graphs.  Here we can see the cross entropy of the tensors.  When tensor training is initiated, the Mnist data set starts off with a cross entropy of ~2.3 and with more training of the data set settles to ~1.6.  The lower the cross entropy the better the fit and accuracy of the data set.  Cross entropy can be used to define the loss function in machine learning and optimization.
+
+**-D. SoftMax and Logistic Regression Results**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(170).png)
+* 
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-8-documentation/ICE-8-screenshots/Screenshot%20(169).png)
+* Confusion Matrix of Mnist data set using logistic regression.  Here we can see that the most accurate number predicted is '1' with an accuracy of 98.3%, the least is number '5' with 84.5%.

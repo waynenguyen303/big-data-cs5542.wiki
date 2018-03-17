@@ -93,6 +93,21 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(255).png)
 * Histogram of AdagradOptimizer().
 
+### AdadeltaOptimizer()
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adadeltaoptomizer/Screenshot%20(258).png)
+* With the new filter parameters, the AdadeltaOptimizer's accuracy went from 9.74% to 10.4%.  Running time went from 81.894 seconds to 29.502 seconds.  
+* This is the fastest optimizer.  Again with its low accuracy rate, this optimizer is not a good choice for the Mnist data set.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adadeltaoptomizer/Screenshot%20(259).png)
+* Cross entropy of AdadeltaOptimizer().
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adadeltaoptomizer/Screenshot%20(260).png)
+* Distribution graph of AdadeltaOptimizer().
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adadeltaoptomizer/Screenshot%20(261).png)
+* Histogram of AdadeltaOptimizer().
+
+****
 
 
 

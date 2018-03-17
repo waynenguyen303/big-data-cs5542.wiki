@@ -107,7 +107,11 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adadeltaoptomizer/Screenshot%20(261).png)
 * Histogram of AdadeltaOptimizer().
 
-****
+**Overall for the Mnist data set, the best optimizer for this filter setting is again the AdamOptimizer().  Its run time was comparable with the other two but its accuracy was by far the best and is recommanded to ust this optimizer versus the other two in any circumstances.**
+
+* **TensorFlow Log Source: **https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-9-source/MNIST_CNN/data/logs
+* **Mnist data set Source: **https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-9-source/MNIST_CNN/MNIST_data
+* **Given TensorFlow CNN model Source: **https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-source/MNIST_CNN/CNNmodel.py
 
 
 

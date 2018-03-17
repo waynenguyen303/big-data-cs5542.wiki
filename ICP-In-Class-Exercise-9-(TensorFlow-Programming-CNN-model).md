@@ -67,6 +67,32 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ##  **-C. Change the configuration of the CNN model. Use filter size 16,36 and 128.**
 
 ### AdamOptimizer()
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(248).png)
+* Changing the filters to a lower parameter makes the AdamOptimizer's accuracy go down from 94.55% to 87.4%.  The running time improved quite a bit from 99.879 seconds to 36.439 seconds. This means there is a trade of accuracy and the time needed to make the CNN model.  The better the accuracy, the more time is need to make the CNN model.  Depending on your needs and situation, the response time might be more important than its accuracy.  For example, humans are impatient and it is proven from Google that even a half second of latency on page loading could mean that the user will not go or use that site.  
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(249).png)
+* Cross entropy of AdamOptimizer().
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(251).png)
+* Distribution graph of AdamOptimizer().
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(252).png)
+* Histogram of AdamOptimizer().
+
+### AdagradOptimizer()
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(257).png)
+* On the lower setting filter parameters, the AdagradOPtimizer's accuracy went from 50.19% to 18.89%.  The time it needed to make the CNN model went from 82.197 seconds to 32.516 seconds.  
+* For this optimizer and its new filter setting, I would not use it for the Mnist data set.  The accuracy is too low and we can see from above that the AdamOptimizer() does a much better job for around the same amount of running time.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(253).png)  
+* Cross entropy of AdagradOptimizer().
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(254).png)
+* Distribution graph of AdagradOptimizer().
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(255).png)
+* Histogram of AdagradOptimizer().
+
 
 
 

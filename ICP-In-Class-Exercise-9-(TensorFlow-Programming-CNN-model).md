@@ -10,13 +10,13 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 
 ***
-**-A. Importing Necessary Libraries in Pycharm**
+### **-A. Importing Necessary Libraries in Pycharm**
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Interpreter.png)
 
 *  In settings, in the Project Interpreter section, add tensor flow library (add any other libraries here if needed). See ICP 2 for detailed instructions https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)
 
-**-B. Implement TensorFlow application for CNN modeling**
+### **-B. Implement TensorFlow application for CNN modeling**
 
 ### **AdamOptimizer()**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(235).png)
@@ -40,7 +40,7 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(239).png)
 * Now using the AdagradOptimizer() method -high lighted in blue-, the test accuracy is only at 50.19% and the time it took to run this method is 82.197 seconds.
 
-![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(239).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(242).png)
 * The AdagradOptimizer() is the top line compared to the AdamOptimizer() -bottom line-.  As we can see, the AdagradOptimizer's cross entropy is worse than the AdamOptimizer.  
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adagradoptimizer/Screenshot%20(243).png) 
@@ -64,7 +64,9 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **Overall, the AdamOptimizer() did the best at 94.55% test accuracy.  It ran a bit slower than the other optimizer's but its dominating accuracy score made it the optimizer of choice for the Mnist data set.**
 
+### **-C. Change the configuration of the CNN model. Use filter size 16,36 and 128.**
 
+### **AdamOptimizer()**
 
 
 

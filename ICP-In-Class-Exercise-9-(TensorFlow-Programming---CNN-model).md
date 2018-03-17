@@ -62,5 +62,9 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adadeltaoptomizer/Screenshot%20(247).png)
 * Histogram graph of all 3 optimizers.
 
+**Overall, the AdamOptimizer() did the best at 94.55% test accuracy.  It ran a bit slower than the other optimizer's but its dominating accuracy score made it the optimizer of choice for the Mnist data set.**
+
+
+
 
 

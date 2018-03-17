@@ -7,3 +7,22 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Train CNN model using different optimizers and compare their results.
 * Change the configuration of the CNN model. Use filter size 16,36 and 128 . Report the results.
 * Show the tensor board of the tasks.
+
+
+***
+**-A. Importing Necessary Libraries in Pycharm**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Interpreter.png)
+
+*  In settings, in the Project Interpreter section, add tensor flow library (add any other libraries here if needed). See ICP 2 for detailed instructions https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)
+
+**-B. Implement TensorFlow application for CNN modeling**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(235).png)
+* Given the TensorFlow application for CNN modeling, download the Mnist data set if it is not included in the application at https://www.tensorflow.org/versions/r1.1/get_started/mnist/beginners.  Adjust the application if needed and run the application with the AdamOptimizer() method as high lighted in blue.  
+* The AdamOptimizer's accuracy is 94.55%.  Time to make the CNN model is 99.879 seconds.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(233).png)
+* Graphical model of the applications testing and training algorithm and CNN model.
+* This graphical model is the same for all different CNN models used in this ICP.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(236).png) 
+* Cross entropy of the AdamOptimizer() method.  This shows the cross entropy is very good and low at under 1.

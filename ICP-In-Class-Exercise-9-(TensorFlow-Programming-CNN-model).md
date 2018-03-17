@@ -10,15 +10,15 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 
 ***
-### **-A. Importing Necessary Libraries in Pycharm**
+##  **-A. Importing Necessary Libraries in Pycharm**
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Interpreter.png)
 
 *  In settings, in the Project Interpreter section, add tensor flow library (add any other libraries here if needed). See ICP 2 for detailed instructions https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)
 
-### **-B. Implement TensorFlow application for CNN modeling**
+##  **-B. Implement TensorFlow application for CNN modeling**
 
-### **AdamOptimizer()**
+### AdamOptimizer()
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(235).png)
 * Given the TensorFlow application for CNN modeling, download the Mnist data set if it is not included in the application at https://www.tensorflow.org/versions/r1.1/get_started/mnist/beginners.  Adjust the application if needed and run the application with the AdamOptimizer() method as high lighted in blue.  
 * The AdamOptimizer's accuracy is 94.55%.  Time to make the CNN model is 99.879 seconds.
@@ -64,9 +64,9 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **Overall, the AdamOptimizer() did the best at 94.55% test accuracy.  It ran a bit slower than the other optimizer's but its dominating accuracy score made it the optimizer of choice for the Mnist data set.**
 
-### **-C. Change the configuration of the CNN model. Use filter size 16,36 and 128.**
+##  **-C. Change the configuration of the CNN model. Use filter size 16,36 and 128.**
 
-### **AdamOptimizer()**
+### AdamOptimizer()
 
 
 

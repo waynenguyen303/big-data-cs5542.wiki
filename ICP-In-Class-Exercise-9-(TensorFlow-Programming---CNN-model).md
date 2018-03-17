@@ -26,3 +26,9 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(236).png) 
 * Cross entropy of the AdamOptimizer() method.  This shows the cross entropy is very good and low at under 1.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(237).png)
+* AdamOptimizer() Cross entropy distribution graph.  Again very good and low at under 1.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-9-documentation/ICE-9-screenshots/adamoptimizer/Screenshot%20(238).png)
+* AdamOptimizer() Cross entropy histogram graph.

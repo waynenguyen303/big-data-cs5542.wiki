@@ -13,4 +13,5 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ***
 **1.A-  Converting images to number array representation**   
-* This can be done in varies ways.  Depending what format the number array needs to be in, there are several online web sites to convert images to a number array.  For example, the Mnist data set uses a ubyte format and images can be converted using scripts at https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(314).png)
+* This can be done in varies ways.  Depending on what format the number array needs to be in, there are several online web sites to convert images to a number array.  For example, the Mnist data set uses a ubyte format and images can be converted using scripts at https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format.  For this implementation, we used scripts at https://www.tensorflow.org/programmers_guide/datasets to convert images to float32 type number array.  This array now represents the images so that we can implement linear regression using tensorflow.  

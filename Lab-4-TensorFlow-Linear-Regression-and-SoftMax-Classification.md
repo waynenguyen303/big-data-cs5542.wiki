@@ -12,4 +12,5 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 
 ***
-**1.A-  Converting images to array representation**   
+**1.A-  Converting images to number array representation**   
+* This can be done in varies ways.  Depending what format the number array needs to be in, there are several online web sites to convert images to a number array.  For example, the Mnist data set uses a ubyte format and images can be converted using scripts at https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format

@@ -51,7 +51,17 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **2.A- Converting project data set images to Mnist format**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(322).png)
-* To implement the given TensorFlow SoftMax classification application.  Images in our project data set needed to be converted to Mnist format.  This is a ubyte format where the image size was 28 x 28 pixels.  Scripts can be implemented @ https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format to format the images.  
+* To implement the given TensorFlow SoftMax classification application.  Images in our project data set needed to be converted to Mnist format.  This is a ubyte format where the image size was 28 x 28 pixels.  Scripts can be implemented @ https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format to format the images. Formatted project images training folder @  https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-4-source/JPG-PNG-to-MNIST-NN-Format-master/training-images 
 * These scripts needs to be run on Linux OS and the images needs to be in the png format and not jpg.
+* The formatted data set images should now be in 4 zipped files: training-images-ubyte.gz, training-labels-ubyte.gz, testing-images-ubyte.gz, and testing-labels-ubyte.gz.  We will add this to the given softmax classification instead of loading the Mnist data set.  
+
+**2.B- Train Project Data Using SoftMax**
+* To properly read the new zipped files, the readMnist.py @ https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-source/MNIST_SOFTMAX/readMnist.py from tensorflow was used for its train() method.  
+
+
+
+
+
+
 
  

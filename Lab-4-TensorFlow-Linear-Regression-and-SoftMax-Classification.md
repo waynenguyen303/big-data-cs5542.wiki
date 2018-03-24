@@ -75,16 +75,19 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **2.D- TensorFlow SoftMax Results**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(311).png)
-* For our data set, we have 403 images that was trained.  The execution time to get Softmax's accuracy is 0.73 seconds.  
+* For our data set, we have 403 images that was used for training and 40 images used as testing.  The execution time to get Softmax's accuracy is 0.73 seconds.  
 * SoftMax accuracy = 25%.  This was surprisingly low since deep learning algorithms should be fairly accurate.  More than likely, this low accuracy is because of the limited training images and also the resizing of the images to 28 x 28 pixels.  A lot of the details from one category to the next got lost when the images were resized to be that small.  
 
 ***
 
-* To prove our point that resizing the images affected Softmax's accuracy.  Logistic regression was run on the 
+* To prove our point that resizing the images affected Softmax's accuracy.  Logistic regression was run on the same data.
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(312).png) 
+* Since the data size was very small the logistic regression run time was only 0.36 seconds.
+* Here we can see that the logistic regression had a much better accuracy of 80%.  
 
 
-
+**SoftMax Source** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-4-source/MNIST_SOFTMAX
+**Tensorboard log** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-4-source/MNIST_SOFTMAX/data/mnist_model/logs/train
 
 
 

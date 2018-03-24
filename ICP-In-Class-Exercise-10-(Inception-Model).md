@@ -24,3 +24,19 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * This of course took a little longer to train but the accuracy improved.
 * The accuracy of the image as a rose = 74.82%.  The image as a sunflower = 13.52% and as a tulip = 11.65%.
 * So with this, depending on the needs of the project, we can can make the model faster but suffer from less accuracy or make the model more accurate by spending more time to make the model. 
+
+## **-C. TensorBoard on Training data**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(325).png)
+* When training the data set, accuracy is very good at ~90% and cross entropy is excellent at around 0.2.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(326).png)
+* Inception model as a graph.  This is the path the data will take to get an image's accuracy.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(327).png)
+* Distribution of the training data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(328).png)
+* Histogram of the training data.
+
+## **-D. TensorBoard of Validation data**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(329).png)

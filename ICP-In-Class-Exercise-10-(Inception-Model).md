@@ -40,3 +40,7 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ## **-D. TensorBoard of Validation data**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(329).png)
+* The validation data set accuracy is a little lower at ~88% than the training data.
+* Cross entropy is a little higher than the training data at ~0.35.
+
+ 

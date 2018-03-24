@@ -17,5 +17,21 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * This can be done in varies ways.  Depending on what format the number array needs to be in, there are several online web sites to convert images to a number array.  For example, the Mnist data set uses a ubyte format and images can be converted using scripts at https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format.  For this implementation, we used scripts at https://www.tensorflow.org/programmers_guide/datasets to convert images to float32 type number array.  This array now represents the images so that we can implement linear regression using tensorflow.  
 
 **1.B- Implementation of TensorFlow Linear Regression**
-* Once we have the number array representation of the training and testing images, a python script was made to utilize tesnsorflow and its algorithms.  Source @ https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-source/lab4Tensor/linearReg.py
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(212).png)
+* Once we have the number array representation of the training and testing images, a python script was made to utilize tesnsorflow and its algorithms.  This linear regression implementation includes cost and optimizer to reduce error and improve accuracy.  Results includes absolute mean square loss difference, training and testing cost. Source @ https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-source/lab4Tensor/linearReg.py
+
+**1.C- Linear Regression Results on single training and testing image**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(318).png)
+* As we can see above, Training cost = 2.096 and the Testing cost = 1.027.  The Absolute mean square loss difference = 1.018.  The cost function measures the performance of this model.  Put simply, a cost function is a measure of how wrong the model is in terms of its ability to estimate the relationship between X and Y. Here we can see that the training and test cost are pretty good with the testing cost being better.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(321).png)
+* Training cost over 100 epochs.  The training cost track for the Adidas logo image stayed pretty low from the beginning at ~6 to the end at ~4.  I'm not for sure why it did not end at ~2 since that was the outputted training cost was 2.096.  Further investigation and testing of the data or code is needed.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(319).png) 
+* This is the plotted points of an Adidas logo image. It was used for the training points.  
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(320).png)
+* This is the plotted points of the sports pants from the picture in section 1.A.  This was used as our testing data points.  
+* As we can see here, the point dispersion is much more closely packed than the Adidas logo (red points). This visually represents that the cost function will be better on the testing image vs the training image.     
+
+

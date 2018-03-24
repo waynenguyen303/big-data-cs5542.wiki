@@ -38,6 +38,8 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(234).png)
 * Plotted points of a different Adidas logo image.  Visually looks similar to the training plot.
-   
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(241).png)   
+* Plotted points of a shoe image.  
 
 

@@ -20,7 +20,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(212).png)
 * Once we have the number array representation of the training and testing images, a python script was made to utilize tesnsorflow and its algorithms.  This linear regression implementation includes cost and optimizer to reduce error and improve accuracy.  Results includes absolute mean square loss difference, training and testing cost. Source @ https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-source/lab4Tensor/linearReg.py
 
-**1.C- Linear Regression Results About Cost Function **
+**1.C- Linear Regression Results About Cost Function**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(318).png)
 * As we can see above, Training cost = 2.096 and the Testing cost = 1.027.  The Absolute mean square loss difference = 1.018.  The cost function measures the performance of this model.  Put simply, a cost function is a measure of how wrong the model is in terms of its ability to estimate the relationship between X and Y. Here we can see that the training and test cost are pretty good with the testing cost being better.
 
@@ -32,6 +32,12 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(320).png)
 * This is the plotted points of the sports pants from the picture in section 1.A.  This was used as our testing data points.  
-* As we can see here, the point dispersion is much more closely packed than the Adidas logo (red points). This visually represents that the cost function will be better on the testing image vs the training image.     
+* As we can see here, the point dispersion is much more closely packed than the Adidas logo (red points). This visually represents that the cost function will be better on the testing image vs the training image.
+
+***
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(234).png)
+* Plotted points of a different Adidas logo image.  Visually looks similar to the training plot.
+   
 
 

@@ -10,3 +10,5 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ***
 ## **-A. Importing Necessary Libraries in Pycharm**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Interpreter.png)
+
+*  In settings, in the Project Interpreter section, add tensorflow library, Flask (add any other libraries here if needed). See ICP 2 for detailed instructions https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)

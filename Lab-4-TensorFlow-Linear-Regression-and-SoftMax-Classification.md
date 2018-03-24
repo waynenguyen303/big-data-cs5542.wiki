@@ -56,7 +56,25 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * The formatted data set images should now be in 4 zipped files: training-images-ubyte.gz, training-labels-ubyte.gz, testing-images-ubyte.gz, and testing-labels-ubyte.gz.  We will add this to the given softmax classification instead of loading the Mnist data set.  
 
 **2.B- Train Project Data Using SoftMax**
-* To properly read the new zipped files, the readMnist.py @ https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-source/MNIST_SOFTMAX/readMnist.py from tensorflow was used for its train() method.  
+
+* To properly read the new zipped files, the readMnist.py @ https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-source/MNIST_SOFTMAX/readMnist.py from tensorflow was used for its train() method. 
+* With this, the given mnist_train.py application can be executed. The execution of this application will train the tensorflow model to the new data set and a tensorflow log is also produced.  This log will now enable us to view the tensorboard.
+
+**2.C- TensorBoard Visualizations** 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(307).png)
+* Scalars - Cross entropy.  This is similar to the cost function of the linear regression model from above.  Here we can see that the training data set cross entropy is around 2.1.  This is almost the same for the cost function of the linear regression model.  Again the lower the cross entropy the better.  On a side note, the more we trained the images, the better the cross entropy.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(308).png)
+* This graph visualization shows how the data is being processed in our Softmax model.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(309).png)
+* Distributions of the training data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(310).png)
+* Histogram of the training data.
+
+
+
 
 
 

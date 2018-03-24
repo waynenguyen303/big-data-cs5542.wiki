@@ -12,3 +12,15 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-7-documentation/ICE-7-screenshots/Interpreter.png)
 
 *  In settings, in the Project Interpreter section, add tensorflow library, Flask (add any other libraries here if needed). See ICP 2 for detailed instructions https://github.com/waynenguyen303/big-data-cs5542/wiki/ICP-In-Class-Exercise-2-(Spark-Program)
+
+## **-B. Implementation of Inception Model**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(323).png)
+* Given the inception model application, change the training step variable to 100 steps. Retrain the model by executing the retrain.py script.
+* To test the model, execute the label_image.py script on the given image.
+* For the accuracy of the given image on 100 steps, the inception model predicted the image as a rose at 68.54%. Sunflowers came next at 17.99% and last was tulips at 13.46%.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(324).png)   
+* To see the difference in what training step size does, we now retrain the model to 200 steps.
+* This of course took a little longer to train but the accuracy improved.
+* The accuracy of the image as a rose = 74.82%.  The image as a sunflower = 13.52% and as a tulip = 11.65%.
+* So with this, depending on the needs of the project, we can can make the model faster but suffer from less accuracy or make the model more accurate by spending more time to make the model. 

@@ -6,10 +6,6 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ## 1. Implement TensorFlow linear regression with your project data set.
    * Plot training cost using Matplotlib in python.
    * Implement cross-validation (Optional)
-## 2. Implement TensorFlow SoftMax classification with your project data set.
-   * Report accuracy.
-   * Report Tensorboard visualizations
-
 
 ***
 **1.A-  Converting images to number array representation**   
@@ -22,7 +18,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 **1.C- Linear Regression Results About Cost Function**
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(318).png)
-* As we can see above, Training cost = 2.096 and the Testing cost = 1.027.  The Absolute mean square loss difference = 1.018.  The cost function measures the performance of this model.  Put simply, a cost function is a measure of how wrong the model is in terms of its ability to estimate the relationship between X and Y. Here we can see that the training and test cost are pretty good with the testing cost being better.
+* As we can see above, Training cost = 2.096 and the Testing cost = 1.027.  The Absolute mean square loss difference = 1.018.  The cost function measures the performance of this model.  Put simply, a cost function is a measure of how wrong the model is in terms of its ability to estimate the relationship between X and Y. Here we can see that the training and test cost are pretty good with the testing cost being better.  This means there is not a lot of noise in our images.  This is because the images in our project data set is of catalog quality, has no background, or models.  The points then could only represent the feature and thus lowering the cost.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(321).png)
 * Training cost over 100 epochs.  The training cost track for the Adidas logo image stayed pretty low from the beginning at ~6 to the end at ~4.  I'm not for sure why it did not end at ~2 since that was the outputted training cost = 2.096.  Further investigation and testing of the data or code is needed.
@@ -32,24 +28,30 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(320).png)
 * This is the plotted points of the sports pants from the picture in section 1.A.  This was used as our testing data points.  
-* As we can see here, the point dispersion is much more closely packed than the Adidas logo (red points). This visually represents that the cost function will be better on the testing image vs the training image.
+* As we can see here, the point dispersion is much more closely packed than the Adidas logo (red points). This visually represents that the cost function will be better on the testing image vs the training image.  
 
 ***
 
 ***
-
+* Extra plot visualization of different apparel categories.
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(234).png)
 * Plotted points of a different Adidas logo image.  Visually looks similar to the training plot.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(241).png)   
 * Plotted points of a shoe image.  
 
-
-
+***
 ***
 
+## 2. Implement TensorFlow SoftMax classification with your project data set.
+   * Report accuracy.
+   * Report Tensorboard visualizations
+
 ***
-
-
 
 **2.A- Converting project data set images to Mnist format**
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-4-documentation/lab-4-screenshots/Screenshot%20(322).png)
+* To implement the given TensorFlow SoftMax classification application.  Images in our project data set needed to be converted to Mnist format.  This is a ubyte format where the image size was 28 x 28 pixels.  Scripts can be implemented @ https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format to format the images.  
+* These scripts needs to be run on Linux OS and the images needs to be in the png format and not jpg.
+
+ 

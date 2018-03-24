@@ -43,4 +43,10 @@ by  Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * The validation data set accuracy is a little lower at ~88% than the training data.
 * Cross entropy is a little higher than the training data at ~0.35.
 
- 
+ ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(330).png)
+* Distribution of validation data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/ICP-10-documentation/ICE-10-screenshots/Screenshot%20(331).png)
+* Histogram of validation data.
+
+**Source** https://github.com/waynenguyen303/big-data-cs5542/tree/master/ICP-10-source

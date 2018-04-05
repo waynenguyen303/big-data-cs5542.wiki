@@ -2,5 +2,5 @@
 By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ***
-## 1. TensorFlow CNN Model
-* Use a CNN model on the project data set.
+## 1. CNN with TensorFlow
+* Use a CNN in TensorFlow on the project data set.

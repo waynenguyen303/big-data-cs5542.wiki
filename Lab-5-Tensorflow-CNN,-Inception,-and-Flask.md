@@ -37,6 +37,12 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Here we can see that the smaller filter size is around 1.5 times faster to execute than the larger filter.  Accuracy only suffers for the AdagradOptimizer and AdamOptimizer with no sports logo data.  The best optimizer to use is the AdamOptimizer.   
 * This chart also shows the difference in accuracy when the data set is split with and without logos.  For the apparel only training data on the large filter, test accuracy is good at 77.50%.  This accuracy goes down to 39.51% when we added back in the sports logo.  This could be due to the fact that each logo brand has many different types of logo styles instead of one unique logo.  
 
+### E. Tensorboard of all Optimizers
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(361).png)
+* Cost of training data per optimizer and filter size. 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(362).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(363).png)
+
 
 
 

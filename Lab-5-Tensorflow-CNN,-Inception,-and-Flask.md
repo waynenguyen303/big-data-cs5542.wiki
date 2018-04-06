@@ -40,8 +40,16 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ### E. Tensorboard of all Optimizers
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(361).png)
 * Cost of training data per optimizer and filter size. 
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(362).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(363).png)
+* Distribution and histogram across all optimizer and filter sizes.
+
+***
+## 2. Inception Model in TensorFlow
+
+
+
 
 
 

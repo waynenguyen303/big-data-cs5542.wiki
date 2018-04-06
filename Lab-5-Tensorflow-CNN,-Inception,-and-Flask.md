@@ -13,10 +13,12 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * To use the given CNN application with TensorFlow, the project data set needs to be resized to 28 x 28 pixels.  The resized images then needs to be converted to an ubyte array and grouped to training or testing zipped files.  Details of how to do this conversion can be seen at https://github.com/waynenguyen303/big-data-cs5542/wiki/Lab-4-TensorFlow-Linear-Regression-and-SoftMax-Classification and scripts can be downloaded at https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format/blob/master/convert-images-to-mnist-format.py.      
 * **Training and Testing Images @** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-training-images-cnn , https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-test-images-cnn
 * Once the data set conversion is complete, we can now run the given CNN application with a few modifications to the script. 
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(351).png) 
 
 ### C. TensorBoard
 * A log of the CNN application will be created upon execution and can be seen on the TensorBoard.
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(366).png)
 * This shows the cross entropy or cost of the training data set.  For this data set, the cost is excellent at almost 0 when the CNN model is done training.  This means there is very little noise or outliers in each image category.
 
@@ -29,6 +31,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ### D.  Choice of CNN Optimizer and Filter Sizes
 * To evaluate this CNN model with the data set, we can choose from a variety of different optimizer and set the filter sizes according to the users need.  
+
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(360).png)
 * Here we can see that the training accuracy goes very well and ends at 100%.  The model then uses the test images to see how well the trained CNN model fits.  Alas, for this data set the test accuracy is only 39.5%, which is considered far too low for our project needs.
 * To see if we can get better accuracy, a variety of different optimizer algorithms can be chosen and executed to see which one is best for the project data set. Filter sizes also play an important role in the test accuracy.  The bigger the filter size the more accurate it will be but it will take longer to calculate.  
@@ -59,7 +62,23 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Here we can see that the cross entropy at step 199 is 0.440388, validation accuracy = 80.04%, training accuracy = 90.04%.  The final test accuracy = 89.9%.  This is for a step size of 200.  The bigger the step size the better its accuracy, but of course the longer it takes to train the data.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(377).png)  
-* To compare accuracies, the step size is lowered to 100 steps.  This of course took less time to execute than the one above with a step size of 200.  The cross entropy is 0.715281 which is worse but still good for the project data set.  Validation accuracy = 86.0%, training accuracy = 87.0%, and final test accuracy = 88.4%.  This is all a little bit lower than the one with a step size of 200.  For the execution time saved to make this model, this setting would be used since the accuracy only suffers slightly when compared to the time saved.       
+* To compare accuracies, the step size is lowered to 100 steps.  This of course took less time to execute than the one above with a step size of 200.  The cross entropy is 0.715281 which is worse but still good for the project data set.  Validation accuracy = 86.0%, training accuracy = 87.0%, and final test accuracy = 88.4%.  This is all a little bit lower than the one with a step size of 200.  For the execution time saved to make this model, this setting would be used since the accuracy only suffers slightly when compared to the time saved.      
+
+### B. TensorBoard of Inception Model
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(370).png) 
+* Cross entropy (cost) and accuracy of training data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(371).png)
+* Graphical model of the Inception method.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(372).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(373).png)
+* Distribution and histogram of training data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(374).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(375).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(376).png)
+* The above three images are the TensorBoard of the validation data.
 
 
 

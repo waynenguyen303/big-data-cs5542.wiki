@@ -99,7 +99,14 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * Use FLASK for creating Web Application of the project data set
 
 ### A. Flask Implementation
-* For Windows OS, 
+* To run Flask in the Windows OS, 
+   * First, install a virtual machine using the command line: pip install virtualenv
+   * Second, install Flask: pip install flask
+   * Third, in your IDE, configure and install a virtualization package in your project.  For Pycharm it creates a 'venv' folder in your project.
+   * Forth, using the command console, go into the venv/Scripts folder and run the activate.exe file.  This will start the virtual environment in the command console.
+   * Fifth, go to the correct folder in the command console and set the FLASK_APP to the correct script to run. In this case: set FLASK_APP=image_label.py
+   * Sixth, to start the flask application: flask run
+
 
 
 

@@ -11,6 +11,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ### B. Converting Data Set to MNIST Format
 * To use the given CNN application with TensorFlow, the project data set needs to be resized to 28 x 28 pixels.  The resized images then needs to be converted to an ubyte array and grouped to training or testing zipped files.  Details of how to do this conversion can be seen at https://github.com/waynenguyen303/big-data-cs5542/wiki/Lab-4-TensorFlow-Linear-Regression-and-SoftMax-Classification and scripts can be downloaded at https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format/blob/master/convert-images-to-mnist-format.py.      
+* **Training and Testing Images @** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-training-images-cnn , https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-test-images-cnn
 * Once the data set conversion is complete, we can now run the given CNN application with a few modifications to the script. 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(351).png) 
 
@@ -36,7 +37,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * This chart compares three optimizer: Adagrad, Adadelta, and Adam.  The large filter size is (32, 64, 1024) and the small filter size is (18,36, 128).
 * Here we can see that the smaller filter size is around 1.5 times faster to execute than the larger filter.  Accuracy only suffers for the AdagradOptimizer and AdamOptimizer with no sports logo data.  The best optimizer to use is the AdamOptimizer.   
 * This chart also shows the difference in accuracy when the data set is split with and without logos.  For the apparel only training data on the large filter, test accuracy is good at 77.50%.  This accuracy goes down to 39.51% when we added back in the sports logo.  This could be due to the fact that each logo brand has many different types of logo styles instead of one unique logo.  
-* **Source @ ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-CNN
+* **Source @** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-CNN
 
 ### E. Tensorboard of all Optimizers
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(361).png)
@@ -45,7 +46,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(362).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(363).png)
 * Distribution and histogram across all optimizer and filter sizes.
-* **TensorBoard logs @ ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-CNN/data/logs
+* **TensorBoard logs @** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-CNN/data/logs
 
 ***
 ## 2. Inception Model in TensorFlow

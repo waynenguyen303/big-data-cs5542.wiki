@@ -36,6 +36,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * This chart compares three optimizer: Adagrad, Adadelta, and Adam.  The large filter size is (32, 64, 1024) and the small filter size is (18,36, 128).
 * Here we can see that the smaller filter size is around 1.5 times faster to execute than the larger filter.  Accuracy only suffers for the AdagradOptimizer and AdamOptimizer with no sports logo data.  The best optimizer to use is the AdamOptimizer.   
 * This chart also shows the difference in accuracy when the data set is split with and without logos.  For the apparel only training data on the large filter, test accuracy is good at 77.50%.  This accuracy goes down to 39.51% when we added back in the sports logo.  This could be due to the fact that each logo brand has many different types of logo styles instead of one unique logo.  
+* **Source @ ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-CNN
 
 ### E. Tensorboard of all Optimizers
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(361).png)
@@ -44,11 +45,15 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(362).png)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(363).png)
 * Distribution and histogram across all optimizer and filter sizes.
+* **TensorBoard logs @ ** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/MNIST-format-CNN/data/logs
 
 ***
 ## 2. Inception Model in TensorFlow
+* Use Inception Model on the project data set.
 
-
+### A. Train Project Data Set using the Inception Model
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(369).png)
+* Given the Inception application, in the retrain.py script, place the data set into the necessary folders and  
 
 
 

@@ -5,9 +5,26 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ## 1. Convolutional Neural Network (CNN) in TensorFlow
 * Use a CNN in TensorFlow on the project data set.
 
-### - A. Project Data Set Details
+### A. Project Data Set Details
 * The project data set used is comprised of jpeg or png images.  The images are of sports related apparel and sport logos. 
  They are of varying pixel sizes and average around 300 x 300 pixels.  The images are sub divided into ten categories: tops, bottoms, hats, shoes, watches, Nike logos, Puma logos, Adidas logos, New balance logos, and Under Armor logos.  Each category has around 100 images for training and 10 images for testing.  The images are of catalog quality which means there is little to no background or noise.
 
-### -B. Converting Data Set to MNIST Format
+### B. Converting Data Set to MNIST Format
 * To use the given CNN application with TensorFlow, the project data set needs to be resized to 28 x 28 pixels.  The resized images then needs to be converted to an ubyte array and grouped to training or testing zipped files.  Details of how to do this conversion can be seen at https://github.com/waynenguyen303/big-data-cs5542/wiki/Lab-4-TensorFlow-Linear-Regression-and-SoftMax-Classification and scripts can be downloaded at https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format/blob/master/convert-images-to-mnist-format.py.      
+* Once the data set conversion is complete, we can now run the given CNN application with a few modifications to the script. 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(351).png) 
+
+### C. TensorBoard
+* A log of the CNN application will be created upon execution and can be seen on the TensorBoard.
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(366).png)
+* This shows the cross entropy or cost of the training data set.  For this data set, the cost is excellent at almost 0 when the CNN model is done training.  This means there is very little noise or outliers in each image category.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(354).png)
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(355).png)
+* Distribution and Histogram of the training data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(365).png)
+* This is the graphical model of the CNN application.  This shows how the convolution layers, cost functions, optimizer, etc are being used to train our data set.
+
+### D.  Choice of CNN Optimizer and Filter Sizes
+* To evaluate this CNN model with the data set, 

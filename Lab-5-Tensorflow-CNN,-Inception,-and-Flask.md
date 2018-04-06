@@ -33,6 +33,10 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * To see if we can get better accuracy, a variety of different optimizer algorithms can be chosen and executed to see which one is best for the project data set. Filter sizes also play an important role in the test accuracy.  The bigger the filter size the more accurate it will be but it will take longer to calculate.  
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(368).png) 
-* 
+* This chart compares three optimizer: Adagrad, Adadelta, and Adam.  The large filter size is (32, 64, 1024) and the small filter size is (18,36, 128).
+* Here we can see that the smaller filter size is around 1.5 times faster to execute than the larger filter.  Accuracy only suffers for the AdagradOptimizer and AdamOptimizer with no sports logo data.  The best optimizer to use is the AdamOptimizer.   
+* This chart also shows the difference in accuracy when the data set is split with and without logos.  For the apparel only training data on the large filter, test accuracy is good at 77.50%.  This accuracy goes down to 39.51% when we added back in the sports logo.  This could be due to the fact that each logo brand has many different types of logo styles instead of one unique logo.  
+
+
 
 

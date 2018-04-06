@@ -59,7 +59,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(369).png)
 * Given the Inception application, in the retrain.py script, place the data set into the necessary folders and in the output_labels.txt write all the data category (one per line).  Change directory path as needed.
 * Once setup is done, execution of the retain.py script will make bottleneck text of the images, logs of the training/validation to view in TensorBoard, and the output_graph.pb file. 
-* Here we can see that the cross entropy at step 199 is 0.440388, validation accuracy = 80.04%, training accuracy = 90.04%.  The final test accuracy = 89.9%.  This is for a step size of 200.  The bigger the step size the better its accuracy, but of course the longer it takes to train the data.
+* Here we can see that the cross entropy at step 199 is 0.440388, validation accuracy = 89.0%, training accuracy = 93.0%.  The final test accuracy = 89.9%.  This is for a step size of 200.  The bigger the step size the better its accuracy, but of course the longer it takes to train the data.
 
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(377).png)  
 * To compare accuracies, the step size is lowered to 100 steps.  This of course took less time to execute than the one above with a step size of 200.  The cross entropy is 0.715281 which is worse but still good for the project data set.  Validation accuracy = 86.0%, training accuracy = 87.0%, and final test accuracy = 88.4%.  This is all a little bit lower than the one with a step size of 200.  For the execution time saved to make this model, this setting would be used since the accuracy only suffers slightly when compared to the time saved.      
@@ -103,7 +103,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * First, install a virtual machine using the command line: pip install virtualenv
    * Second, install Flask: pip install flask
    * Third, in your IDE, configure and install a virtualization package in your project.  For Pycharm it creates a 'venv' folder in your project.
-   * Forth, using the command console, go into the venv/Scripts folder and run the activate.exe file.  This will start the virtual environment in the command console.
+   * Fourth, using the command console, go into the venv/Scripts folder and run the activate.exe file.  This will start the virtual environment in the command console.
    * Fifth, go to the correct folder in the command console and set the FLASK_APP to the correct script to run. In this case: set FLASK_APP=image_label.py
    * Sixth, to start the flask application enter: flask run
 

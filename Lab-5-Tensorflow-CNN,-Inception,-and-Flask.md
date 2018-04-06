@@ -80,6 +80,17 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(376).png)
 * The above three images are the TensorBoard of the validation data.
 
+### C. Testing Inception Model
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(378).png)
+* Given the label_image.py script, insert a test image and execute the program to see how well the Inception model can classify the image.
+* Here we can see that the Inception model does very well to classify this image as a hat at 80.12%.  It also classify the next highest category as a Nike logo at 4.2%.  These are great results and looks very promising.  The accuracy alone proves this model is a better fit than the CNN model and will be used for the project.  Also since the accuracy rate is normalized over the 10 categories, the order in which the inception model gives us back as the results is more important than the accuracy rate.  This means we can hopefully use the first 2 results back for our recommendation system instead of just the first result.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(379).png)  
+* The model classify this image as tops at 69.75% then an Under Armor logo at 8.2%.  The tops classification is correct but not the logo classification.  The right Nike logo classification came in 5th.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(380).png)
+* The model classify this image as a watch at 73.17% then Nike logo at 4.44%.  Again the watch classification is correct but not the logo classification.  
+* So upon further review, this Inception model works very well for the project data set but only the first result can be used with confidence to classify the image.  To get the logo correct with confidence, another algorithm needs to be considered or split the data into two primary sets of apparel and logo.  With this, the inception model can be ran twice, once for the apparel classification and once again for the logo classification.  
 
 
 

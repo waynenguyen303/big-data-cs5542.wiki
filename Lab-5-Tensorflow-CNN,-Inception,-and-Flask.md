@@ -54,7 +54,11 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ### A. Train Project Data Set using the Inception Model
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(369).png)
-* Given the Inception application, in the retrain.py script, place the data set into the necessary folders and  
+* Given the Inception application, in the retrain.py script, place the data set into the necessary folders and in the output_labels.txt write all the data category (one per line).  Change directory path as needed.
+* Once setup is done, execution of the retain.py script will make bottleneck text of the images, logs of the training/validation to view in TensorBoard, and the output_graph.pb file. 
+* Here we can see that the cross entropy at step 199 is 0.440388, validation accuracy = 80.04%, training accuracy = 90.04%.  The final test accuracy = 89.9%.  This is for a step size of 200.  The bigger the step size the better its accuracy, but of course the longer it takes to train the data.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(377).png)      
 
 
 

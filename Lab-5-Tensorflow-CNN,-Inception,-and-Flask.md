@@ -29,5 +29,10 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 ### D.  Choice of CNN Optimizer and Filter Sizes
 * To evaluate this CNN model with the data set, we can choose from a variety of different optimizer and set the filter sizes according to the users need.  
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(360).png)
+* Here we can see that the training accuracy goes very well and ends at 100%.  The model then uses the test images to see how well the trained CNN model fits.  Alas, for this data set the test accuracy is only 39.5%, which is considered far too low for our project needs.
+* To see if we can get better accuracy, a variety of different optimizer algorithms can be chosen and executed to see which one is best for the project data set. Filter sizes also play an important role in the test accuracy.  The bigger the filter size the more accurate it will be but it will take longer to calculate.  
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(368).png) 
+* 
 
 

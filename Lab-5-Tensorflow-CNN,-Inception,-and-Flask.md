@@ -92,6 +92,14 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * The model classify this image as a watch at 73.17% then Nike logo at 4.44%.  Again the watch classification is correct but not the logo classification.  
 * So upon further review, this Inception model works very well for the project data set but only the first result can be used with confidence to classify the image.  To get the logo correct with confidence, another algorithm needs to be considered or split the data into two primary sets of apparel and logo.  With this, the inception model can be ran twice, once for the apparel classification and once again for the logo classification.  
 
+* **Source @** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/RetrainInceptionFinalLayer-sports_data
+
+***
+## 3. Flask Web Application using Inception Model
+* Use FLASK for creating Web Application of the project data set
+
+### A. Flask Implementation
+* For Windows OS, 
 
 
 

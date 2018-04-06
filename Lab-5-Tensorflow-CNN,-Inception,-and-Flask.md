@@ -105,7 +105,29 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
    * Third, in your IDE, configure and install a virtualization package in your project.  For Pycharm it creates a 'venv' folder in your project.
    * Forth, using the command console, go into the venv/Scripts folder and run the activate.exe file.  This will start the virtual environment in the command console.
    * Fifth, go to the correct folder in the command console and set the FLASK_APP to the correct script to run. In this case: set FLASK_APP=image_label.py
-   * Sixth, to start the flask application: flask run
+   * Sixth, to start the flask application enter: flask run
+
+### B. Flask Web Application Results
+* Given the flask application, change the output_graph.pb file and output_labels.txt file to the project data's corresponding files that was made with the Inception model training.  Change any images to the ones you want to predict.
+ 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(381).png)
+* With this web application, we now have a way for clients to use and test the model.  Since we are still using the inception model, the predicted results are almost always correct. Here the web application predicted the image as a hat.  On the console, we can see that it predicted this image as a hat at 78.19% then Under Armor logo at 5.8%.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(382).png)     
+* Predicted this image as an Adidas logo at 39.18%.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(383).png)
+* Predicted this image as a shoe at 71.3% then New Balance logo at 14.9%.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(384).png)
+* Predicted this image as a watch at 85.5% but the next result says it was a Nike logo.
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(385).png)
+* Predicted this image as a top at 64.3% but the next result says it was an Under Armor logo
+
+* Overall, the web application did very well the predict these images.  More work needs to be done to classify the logos within the image.  
+
+* **Source @** https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-5-source/tensorflow-cnn-web-sports_data
 
 
 

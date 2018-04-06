@@ -27,4 +27,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 * This is the graphical model of the CNN application.  This shows how the convolution layers, cost functions, optimizer, etc are being used to train our data set.
 
 ### D.  Choice of CNN Optimizer and Filter Sizes
-* To evaluate this CNN model with the data set, 
+* To evaluate this CNN model with the data set, we can choose from a variety of different optimizer and set the filter sizes according to the users need.  
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-5-documentation/lab-5-screenshots/Screenshot%20(360).png)
+
+

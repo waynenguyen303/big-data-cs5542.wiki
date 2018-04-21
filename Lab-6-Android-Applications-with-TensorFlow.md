@@ -27,3 +27,7 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 
 ## 3. Image Classification using Tensorflow Lite
+* Tutorial to implement TensorFlow Lite @ http://androidkt.com/image-classify-tensorflow-lite/
+ 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-6-documentation/Lab-6-screenshots/Screenshot%20(388).png)
+* Architecture and work flow of TensorFlow Lite

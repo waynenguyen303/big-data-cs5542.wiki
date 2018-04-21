@@ -19,4 +19,11 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
 
 ## 2. TensorFlow Server REST API & Web Client
 
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-6-documentation/Lab-6-screenshots/Screenshot%20(386).png)
+* https://github.com/sugyan/tensorflow-mnist shows a simple restAPI example by using Flask and loading pre-trained mode (restore).
+
+![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-6-documentation/Lab-6-screenshots/Screenshot%20(387).png)
+* Architecture and work flow of TensorFlow REST API and web client
+
+
 ## 3. Image Classification using Tensorflow Lite

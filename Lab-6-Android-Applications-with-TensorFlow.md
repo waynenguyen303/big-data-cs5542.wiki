@@ -31,3 +31,4 @@ By Wayne Nguyen (ID:18) and Hongcheng Jiang (ID:6)
  
 ![](https://github.com/waynenguyen303/big-data-cs5542/blob/master/Lab-6-documentation/Lab-6-screenshots/Screenshot%20(388).png)
 * Architecture and work flow of TensorFlow Lite
+* Source @ https://github.com/waynenguyen303/big-data-cs5542/tree/master/Lab-6-source/TensorflowLite-master
